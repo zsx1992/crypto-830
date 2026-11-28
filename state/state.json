@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-11-28T17:08:10.936634+00:00",
+  "lastScanAt": "2026-11-28T18:06:55.440920+00:00",
   "pushedSignals": [
     {
       "symbol": "ONDOUSDT",
@@ -586,24 +586,54 @@
       "breakoutIndex": 214,
       "breakoutPrice": 2.473e-06,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "BARDUSDT",
+      "patternType": "symmetrical_triangle",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 71,
+      "detectedAt": "2026-11-28T18:06:45.904768+00:00",
+      "pushedAt": "2026-11-28T18:06:45.904768+00:00",
+      "cooldownUntil": "2026-11-29T02:06:45.904768+00:00",
+      "signalHash": "340c0e57c2707b1c",
+      "endMs": 1794110400000,
+      "breakoutIndex": 180,
+      "breakoutPrice": 0.1068,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "BCHUSDT",
+      "patternType": "rising_wedge",
+      "interval": "1d",
+      "direction": "SHORT",
+      "strength": 59,
+      "detectedAt": "2026-11-28T18:06:50.215127+00:00",
+      "pushedAt": "2026-11-28T18:06:50.215127+00:00",
+      "cooldownUntil": "2026-11-29T18:06:50.215127+00:00",
+      "signalHash": "0f1681a7045778d8",
+      "endMs": 1793808000000,
+      "breakoutIndex": 216,
+      "breakoutPrice": 268.57,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 545,
+    "scanned_pairs": 529,
     "failed_pairs": 1,
-    "candidates": 205,
-    "confirmed": 32,
-    "after_scoring": 13,
+    "candidates": 203,
+    "confirmed": 30,
+    "after_scoring": 11,
     "after_dedup": 2,
     "pushed": 2,
-    "observed": 2,
-    "duration_seconds": 309.5,
+    "observed": 1,
+    "duration_seconds": 403.5,
     "source_stats": {
-      "okx": 545
+      "okx": 529
     },
     "health_stats": {
-      "healthy": 525,
-      "sensitive": 20
+      "healthy": 510,
+      "sensitive": 19
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -612,9 +642,9 @@
       "volume": 0,
       "geometry": 6,
       "trend": 6,
-      "stale": 26,
-      "demote_hs_top": 2,
-      "demote_counter1h": 1,
+      "stale": 25,
+      "demote_hs_top": 1,
+      "demote_counter1h": 2,
       "demote_counter1d": 3
     }
   },
@@ -1258,6 +1288,22 @@
       "breakoutPrice": 623.52,
       "reconfirmAt": null,
       "gate": "demote_counter1d"
+    },
+    {
+      "symbol": "PONSUSDT",
+      "patternType": "ascending_channel",
+      "interval": "15m",
+      "direction": "LONG",
+      "strength": 81,
+      "detectedAt": "2026-11-28T18:06:55.440761+00:00",
+      "pushedAt": "2026-11-28T18:06:55.440761+00:00",
+      "cooldownUntil": "2026-11-28T18:36:55.440761+00:00",
+      "signalHash": "815bb36e1a11ee52",
+      "endMs": 1795725000000,
+      "breakoutIndex": 441,
+      "breakoutPrice": 0.095,
+      "reconfirmAt": null,
+      "gate": "demote_counter1h"
     }
   ]
 }
