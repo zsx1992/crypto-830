@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-11-28T21:59:45.686566+00:00",
+  "lastScanAt": "2026-11-28T23:00:01.791020+00:00",
   "pushedSignals": [
     {
       "symbol": "JUPUSDT",
@@ -589,68 +589,36 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 521,
+    "scanned_pairs": 513,
     "failed_pairs": 1,
-    "candidates": 198,
-    "confirmed": 27,
+    "candidates": 185,
+    "confirmed": 26,
     "after_scoring": 10,
-    "after_dedup": 1,
-    "pushed": 1,
-    "observed": 0,
-    "duration_seconds": 368.4,
+    "after_dedup": 0,
+    "pushed": 0,
+    "observed": 1,
+    "duration_seconds": 358.7,
     "source_stats": {
-      "okx": 521
+      "okx": 513
     },
     "health_stats": {
-      "healthy": 504,
-      "sensitive": 17
+      "healthy": 495,
+      "sensitive": 18
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 1,
       "volume": 0,
-      "geometry": 4,
+      "geometry": 5,
       "trend": 6,
-      "stale": 23,
-      "demote_hs_top": 1,
+      "stale": 22,
+      "demote_hs_top": 0,
       "demote_counter1h": 1,
-      "demote_counter1d": 4
+      "demote_counter1d": 3
     }
   },
   "observedSignals": [
-    {
-      "symbol": "INITUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "15m",
-      "direction": "LONG",
-      "strength": 79,
-      "detectedAt": "2026-11-21T22:34:13.109029+00:00",
-      "pushedAt": "2026-11-21T22:34:13.109029+00:00",
-      "cooldownUntil": "2026-11-21T23:04:13.109029+00:00",
-      "signalHash": "589a6edb176446aa",
-      "endMs": 1795288500000,
-      "breakoutIndex": 596,
-      "breakoutPrice": 0.09376,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
-    {
-      "symbol": "ZROUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "15m",
-      "direction": "LONG",
-      "strength": 78,
-      "detectedAt": "2026-11-21T22:34:18.170463+00:00",
-      "pushedAt": "2026-11-21T22:34:18.170463+00:00",
-      "cooldownUntil": "2026-11-21T23:04:18.170463+00:00",
-      "signalHash": "52ac8b165333b5e7",
-      "endMs": 1795277700000,
-      "breakoutIndex": 592,
-      "breakoutPrice": 1.1855,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
     {
       "symbol": "LITUSDT",
       "patternType": "head_shoulders_top",
@@ -1256,6 +1224,22 @@
       "endMs": 1795725000000,
       "breakoutIndex": 441,
       "breakoutPrice": 0.095,
+      "reconfirmAt": null,
+      "gate": "demote_counter1h"
+    },
+    {
+      "symbol": "SNXXUSDT",
+      "patternType": "head_shoulders_bottom",
+      "interval": "15m",
+      "direction": "LONG",
+      "strength": 73,
+      "detectedAt": "2026-11-28T23:00:01.790852+00:00",
+      "pushedAt": "2026-11-28T23:00:01.790852+00:00",
+      "cooldownUntil": "2026-11-28T23:30:01.790852+00:00",
+      "signalHash": "d469e3156d8764ba",
+      "endMs": 1795673700000,
+      "breakoutIndex": 422,
+      "breakoutPrice": 1.667,
       "reconfirmAt": null,
       "gate": "demote_counter1h"
     }
