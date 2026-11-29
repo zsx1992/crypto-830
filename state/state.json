@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-11-29T12:43:24.663415+00:00",
+  "lastScanAt": "2026-11-29T13:43:07.384593+00:00",
   "pushedSignals": [
     {
       "symbol": "HUSDT",
@@ -529,21 +529,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 543,
+    "scanned_pairs": 565,
     "failed_pairs": 1,
-    "candidates": 186,
+    "candidates": 194,
     "confirmed": 26,
     "after_scoring": 8,
-    "after_dedup": 1,
-    "pushed": 1,
+    "after_dedup": 0,
+    "pushed": 0,
     "observed": 0,
-    "duration_seconds": 257.8,
+    "duration_seconds": 264.5,
     "source_stats": {
-      "okx": 543
+      "okx": 565
     },
     "health_stats": {
-      "healthy": 524,
-      "sensitive": 19
+      "healthy": 543,
+      "sensitive": 22
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -551,11 +551,11 @@
       "rr": 1,
       "volume": 0,
       "geometry": 5,
-      "trend": 5,
-      "stale": 22,
+      "trend": 4,
+      "stale": 23,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
-      "demote_counter1d": 4
+      "demote_counter1d": 5
     }
   },
   "observedSignals": [
