@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-11-29T03:55:46.087402+00:00",
+  "lastScanAt": "2026-11-29T06:26:43.983626+00:00",
   "pushedSignals": [
     {
       "symbol": "INTCUSDT",
@@ -511,36 +511,51 @@
       "breakoutIndex": 119,
       "breakoutPrice": 0.007073,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "PNUTUSDT",
+      "patternType": "ascending_channel",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 65,
+      "detectedAt": "2026-11-29T06:26:39.173024+00:00",
+      "pushedAt": "2026-11-29T06:26:39.173024+00:00",
+      "cooldownUntil": "2026-11-29T08:26:39.173024+00:00",
+      "signalHash": "4157948442ce2517",
+      "endMs": 1795903200000,
+      "breakoutIndex": 392,
+      "breakoutPrice": 0.02583,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 521,
-    "failed_pairs": 1,
-    "candidates": 187,
-    "confirmed": 25,
-    "after_scoring": 10,
-    "after_dedup": 0,
-    "pushed": 0,
-    "observed": 0,
-    "duration_seconds": 264.6,
+    "scanned_pairs": 504,
+    "failed_pairs": 0,
+    "candidates": 179,
+    "confirmed": 24,
+    "after_scoring": 9,
+    "after_dedup": 1,
+    "pushed": 1,
+    "observed": 1,
+    "duration_seconds": 370.5,
     "source_stats": {
-      "okx": 521
+      "okx": 504
     },
     "health_stats": {
-      "healthy": 500,
-      "sensitive": 21
+      "healthy": 484,
+      "sensitive": 20
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 1,
       "volume": 0,
-      "geometry": 5,
+      "geometry": 4,
       "trend": 5,
-      "stale": 23,
+      "stale": 21,
       "demote_hs_top": 0,
       "demote_counter1h": 0,
-      "demote_counter1d": 4
+      "demote_counter1d": 5
     }
   },
   "observedSignals": [
@@ -1151,6 +1166,22 @@
       "breakoutPrice": 1.667,
       "reconfirmAt": null,
       "gate": "demote_counter1h"
+    },
+    {
+      "symbol": "MEUSDT",
+      "patternType": "head_shoulders_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 73,
+      "detectedAt": "2026-11-29T06:26:43.983454+00:00",
+      "pushedAt": "2026-11-29T06:26:43.983454+00:00",
+      "cooldownUntil": "2026-11-29T14:26:43.983454+00:00",
+      "signalHash": "11d71e971ddb0d4a",
+      "endMs": 1793289600000,
+      "breakoutIndex": 117,
+      "breakoutPrice": 0.05656,
+      "reconfirmAt": null,
+      "gate": "trend"
     }
   ]
 }
