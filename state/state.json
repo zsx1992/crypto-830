@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-11-29T06:26:43.983626+00:00",
+  "lastScanAt": "2026-11-29T12:43:24.663415+00:00",
   "pushedSignals": [
-    {
-      "symbol": "INTCUSDT",
-      "patternType": "double_top",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 77,
-      "detectedAt": "2026-11-22T07:57:33.463917+00:00",
-      "pushedAt": "2026-11-22T07:57:33.463917+00:00",
-      "cooldownUntil": "2026-11-22T15:57:33.463917+00:00",
-      "signalHash": "0a02c067b9fa1ebb",
-      "endMs": 1793217600000,
-      "breakoutIndex": 159,
-      "breakoutPrice": 71.21,
-      "reconfirmAt": null
-    },
     {
       "symbol": "HUSDT",
       "patternType": "descending_channel",
@@ -526,71 +511,54 @@
       "breakoutIndex": 392,
       "breakoutPrice": 0.02583,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "INTCUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 79,
+      "detectedAt": "2026-11-29T12:43:24.663146+00:00",
+      "pushedAt": "2026-11-29T12:43:24.663146+00:00",
+      "cooldownUntil": "2026-11-29T20:43:24.663146+00:00",
+      "signalHash": "0a02c067b9fa1ebb",
+      "endMs": 1793217600000,
+      "breakoutIndex": 115,
+      "breakoutPrice": 71.21,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 504,
-    "failed_pairs": 0,
-    "candidates": 179,
-    "confirmed": 24,
-    "after_scoring": 9,
+    "scanned_pairs": 543,
+    "failed_pairs": 1,
+    "candidates": 186,
+    "confirmed": 26,
+    "after_scoring": 8,
     "after_dedup": 1,
     "pushed": 1,
-    "observed": 1,
-    "duration_seconds": 370.5,
+    "observed": 0,
+    "duration_seconds": 257.8,
     "source_stats": {
-      "okx": 504
+      "okx": 543
     },
     "health_stats": {
-      "healthy": 484,
-      "sensitive": 20
+      "healthy": 524,
+      "sensitive": 19
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 1,
       "volume": 0,
-      "geometry": 4,
+      "geometry": 5,
       "trend": 5,
-      "stale": 21,
-      "demote_hs_top": 0,
+      "stale": 22,
+      "demote_hs_top": 3,
       "demote_counter1h": 0,
-      "demote_counter1d": 5
+      "demote_counter1d": 4
     }
   },
   "observedSignals": [
-    {
-      "symbol": "HUMAUSDT",
-      "patternType": "double_top",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 74,
-      "detectedAt": "2026-11-22T07:57:38.049003+00:00",
-      "pushedAt": "2026-11-22T07:57:38.049003+00:00",
-      "cooldownUntil": "2026-11-22T15:57:38.049003+00:00",
-      "signalHash": "c6857c715034c9eb",
-      "endMs": 1791878400000,
-      "breakoutIndex": 79,
-      "breakoutPrice": 0.0279,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
-    {
-      "symbol": "BERAUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "15m",
-      "direction": "LONG",
-      "strength": 78,
-      "detectedAt": "2026-11-22T10:27:17.581762+00:00",
-      "pushedAt": "2026-11-22T10:27:17.581762+00:00",
-      "cooldownUntil": "2026-11-22T10:57:17.581762+00:00",
-      "signalHash": "cd6ca90aa5aab5c4",
-      "endMs": 1795296600000,
-      "breakoutIndex": 597,
-      "breakoutPrice": 0.07866,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
     {
       "symbol": "IRYSUSDT",
       "patternType": "ascending_channel",
