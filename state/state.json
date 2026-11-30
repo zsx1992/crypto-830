@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-11-30T03:03:06.447447+00:00",
+  "lastScanAt": "2026-11-30T03:41:07.578144+00:00",
   "pushedSignals": [
     {
       "symbol": "BONKUSDT",
@@ -501,13 +501,13 @@
   "scanStats": {
     "scanned_pairs": 635,
     "failed_pairs": 1,
-    "candidates": 230,
-    "confirmed": 33,
+    "candidates": 231,
+    "confirmed": 35,
     "after_scoring": 12,
     "after_dedup": 0,
     "pushed": 0,
-    "observed": 1,
-    "duration_seconds": 307.9,
+    "observed": 0,
+    "duration_seconds": 310.3,
     "source_stats": {
       "okx": 635
     },
@@ -520,11 +520,11 @@
       "strength": 0,
       "rr": 1,
       "volume": 0,
-      "geometry": 5,
+      "geometry": 6,
       "trend": 4,
-      "stale": 31,
+      "stale": 32,
       "demote_hs_top": 3,
-      "demote_counter1h": 0,
+      "demote_counter1h": 1,
       "demote_counter1d": 8
     }
   },
