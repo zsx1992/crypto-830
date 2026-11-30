@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-11-30T03:41:07.578144+00:00",
+  "lastScanAt": "2026-11-30T04:05:23.350076+00:00",
   "pushedSignals": [
-    {
-      "symbol": "BONKUSDT",
-      "patternType": "descending_channel",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 77,
-      "detectedAt": "2026-11-23T03:58:49.527912+00:00",
-      "pushedAt": "2026-11-23T03:58:49.527912+00:00",
-      "cooldownUntil": "2026-11-23T11:58:49.527912+00:00",
-      "signalHash": "9bb5d0f6ca4188bd",
-      "endMs": 1794168000000,
-      "breakoutIndex": 248,
-      "breakoutPrice": 2.473e-06,
-      "reconfirmAt": null
-    },
     {
       "symbol": "MINIMAXUSDT",
       "patternType": "descending_channel",
@@ -501,13 +486,13 @@
   "scanStats": {
     "scanned_pairs": 635,
     "failed_pairs": 1,
-    "candidates": 231,
-    "confirmed": 35,
+    "candidates": 232,
+    "confirmed": 36,
     "after_scoring": 12,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 310.3,
+    "duration_seconds": 307.8,
     "source_stats": {
       "okx": 635
     },
@@ -521,11 +506,11 @@
       "rr": 1,
       "volume": 0,
       "geometry": 6,
-      "trend": 4,
-      "stale": 32,
-      "demote_hs_top": 3,
+      "trend": 5,
+      "stale": 35,
+      "demote_hs_top": 4,
       "demote_counter1h": 1,
-      "demote_counter1d": 8
+      "demote_counter1d": 7
     }
   },
   "observedSignals": [
