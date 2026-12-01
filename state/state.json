@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-01T05:15:58.520329+00:00",
+  "lastScanAt": "2026-12-01T05:44:26.648905+00:00",
   "pushedSignals": [
     {
       "symbol": "MINIMAXUSDT",
@@ -436,23 +436,53 @@
       "breakoutIndex": 165,
       "breakoutPrice": 367.42,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "NBISUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 77,
+      "detectedAt": "2026-12-01T05:44:22.647723+00:00",
+      "pushedAt": "2026-12-01T05:44:22.647723+00:00",
+      "cooldownUntil": "2026-12-01T13:44:22.647723+00:00",
+      "signalHash": "e8c4a6f880655f80",
+      "endMs": 1793217600000,
+      "breakoutIndex": 128,
+      "breakoutPrice": 143.94,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "MVLLUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 75,
+      "detectedAt": "2026-12-01T05:44:26.648617+00:00",
+      "pushedAt": "2026-12-01T05:44:26.648617+00:00",
+      "cooldownUntil": "2026-12-01T13:44:26.648617+00:00",
+      "signalHash": "745f6fd8d403fd40",
+      "endMs": 1793217600000,
+      "breakoutIndex": 104,
+      "breakoutPrice": 22.73,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 733,
+    "scanned_pairs": 737,
     "failed_pairs": 3,
-    "candidates": 240,
-    "confirmed": 36,
+    "candidates": 245,
+    "confirmed": 35,
     "after_scoring": 12,
     "after_dedup": 2,
     "pushed": 2,
-    "observed": 1,
-    "duration_seconds": 369.5,
+    "observed": 0,
+    "duration_seconds": 520.0,
     "source_stats": {
-      "okx": 733
+      "okx": 737
     },
     "health_stats": {
-      "healthy": 706,
+      "healthy": 710,
       "sensitive": 27
     },
     "kill_breakdown": {
@@ -462,10 +492,10 @@
       "volume": 0,
       "geometry": 5,
       "trend": 6,
-      "stale": 34,
+      "stale": 33,
       "demote_hs_top": 1,
       "demote_counter1h": 1,
-      "demote_counter1d": 10
+      "demote_counter1d": 9
     }
   },
   "observedSignals": [
