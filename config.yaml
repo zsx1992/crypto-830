@@ -591,3 +591,52 @@ state:
   file: "state/state.json"         # 去重状态文件路径
   cache_key_prefix: "pattern-state-" # Actions cache key 前缀
   cleanup_days: 7                  # 过期信号清理窗口(天)
+
+# === 衍生品挤压预警 (2026-12-01 新增) ===
+#
+# 与形态扫描正交的第二个维度：不看 K 线几何，看杠杆拥挤度。
+# 动机：2026-11-30 EVAA 单日 +400%、RIVER +123%，而 KITE -12%，
+# 三者 K 线形态无法解释分化 —— 驱动来自持仓结构（谁押错方向被强平）。
+#
+# 两个方向：
+#   short_squeeze —— 空头拥挤，向上踩踏（EVAA / RIVER 型）
+#   long_squeeze  —— 多头拥挤，向下踩踏（KITE 型）
+#
+# 用法: python tools/squeeze_scan.py --top-n 120
+# 逻辑与局限详见 src/squeeze.py 顶部注释。
+squeeze:
+  enabled: true
+  top_n: 120                      # 成交额 Top N 标的
+  timeout_seconds: 20
+  retry_max: 2
+  funding_lookback: 21            # 资金费率历史期数（8h/期，21 期≈7天）
+  ls_period: "5m"                 # 多空账户比采样周期: 5m / 1h / 1d
+  oi_period: "1H"                 # OI 历史序列周期: 1H / 1D（5m 不保证支持）
+  oi_lookback_points: 12          # OI 序列取点数，用于算变化率
+
+  thresholds:
+    # --- 资金费率（OKX 返回小数，0.0001 = 0.01%）---
+    funding_neg_watch: -0.0005    # -0.05% 起算空头拥挤
+    funding_neg_severe: -0.0030   # -0.30% 判满格（RIVER 当时 -0.36%）
+    funding_pos_watch: 0.0005     # +0.05% 起算多头拥挤
+    funding_pos_severe: 0.0015    # +0.15% 判满格
+
+    # --- 多空账户比（账户数之比，非持仓量之比）---
+    ls_ratio_low: 0.80            # < 0.8 空头账户占优
+    ls_ratio_high: 2.00           # > 2.0 多头账户占优
+
+    # --- OI 变化率区间（区分「充能中」与「已引爆」）---
+    oi_surge_pct: 20.0            # +20% 以上 = 杠杆在堆积，弹药充足
+    oi_drain_pct: -15.0           # -15% 以下 = 杠杆在撤，挤压已释放
+
+    # --- 出榜门槛 ---
+    min_score: 55.0               # 低于此分不报
+    high_score: 72.0
+    extreme_score: 85.0
+
+  # 推送（默认关闭：先观察几轮，确认信噪比再开）
+  notify:
+    enabled: false
+    webhook_url_env: "SQUEEZE_WEBHOOK_URL"
+    min_level: "high"             # watch / high / extreme
+    max_per_push: 5

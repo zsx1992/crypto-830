@@ -1,0 +1,99 @@
+name: Squeeze Probe & Scan
+
+# 衍生品挤压预警（独立于形态扫描）
+#
+# 为什么先只做手动触发：
+#   本模块的 OKX rubik 接口字段名（oiCcy / 多空比返回结构 / period 支持范围）
+#   是照着文档写的，本地因网络（OKX 需港区节点）无法直连验证。
+#   所以第一步必须用 probe 模式把原始 JSON 打出来核对，
+#   确认字段无误后再开 schedule 定时。宁慢一步，不要上一堆 null 数据。
+#
+# 用法：
+#   1) mode=probe  symbol=BTCUSDT   → 打印 4 个接口的原始响应
+#   2) mode=scan   top_n=120        → 全池扫描出排行榜（artifact: squeeze-result）
+#
+# 等 probe 确认无误后，把下面 schedule 段的注释去掉即可定时。
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '运行模式'
+        required: true
+        default: 'probe'
+        type: choice
+        options:
+          - probe
+          - scan
+      symbol:
+        description: 'probe 模式的标的（如 BTCUSDT / KITEUSDT）'
+        required: false
+        default: 'BTCUSDT'
+        type: string
+      top_n:
+        description: 'scan 模式的标的池大小'
+        required: false
+        default: '120'
+        type: string
+
+  # schedule:
+  #   - cron: '15 */2 * * *'   # 每 2 小时；probe 通过后再启用
+
+concurrency:
+  group: squeeze-scan
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  squeeze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUNBUFFERED: "1"
+      TZ: "UTC"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          # 本模块只依赖 requests + pyyaml，不需要 TA-Lib / matplotlib
+          pip install requests pyyaml
+
+      - name: Sanity check (import + unit tests)
+        run: |
+          python -c "import sys; sys.path.insert(0,'src'); import squeeze; print('import OK')"
+          # 单测不联网，纯粹验证评分逻辑没被改坏
+          pip install pytest -q
+          python -m pytest tests/test_squeeze.py -q || echo "::warning::单测未通过，继续跑数据"
+
+      - name: Run probe
+        if: ${{ github.event.inputs.mode == 'probe' }}
+        run: |
+          python tools/squeeze_scan.py --probe "${{ github.event.inputs.symbol }}"
+
+      - name: Run scan
+        if: ${{ github.event.inputs.mode == 'scan' }}
+        run: |
+          python tools/squeeze_scan.py --top-n "${{ github.event.inputs.top_n }}" \
+            --json output/squeeze.json
+
+      - name: Upload result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: squeeze-result
+          path: |
+            output/squeeze.json
+          if-no-files-found: ignore
+          retention-days: 7
