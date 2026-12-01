@@ -24,11 +24,17 @@ on:
         type: choice
         options:
           - probe
+          - calibrate
           - scan
       symbol:
         description: 'probe 模式的标的（如 BTCUSDT / KITEUSDT）'
         required: false
         default: 'BTCUSDT'
+        type: string
+      symbols:
+        description: 'calibrate 模式的标的列表（逗号分隔）'
+        required: false
+        default: 'BTCUSDT,KITEUSDT,RIVERUSDT,EVAAUSDT'
         type: string
       top_n:
         description: 'scan 模式的标的池大小'
@@ -81,6 +87,12 @@ jobs:
         if: ${{ github.event.inputs.mode == 'probe' }}
         run: |
           python tools/squeeze_scan.py --probe "${{ github.event.inputs.symbol }}"
+
+      - name: Run calibrate
+        if: ${{ github.event.inputs.mode == 'calibrate' }}
+        run: |
+          python tools/squeeze_scan.py \
+            --calibrate "${{ github.event.inputs.symbols }}"
 
       - name: Run scan
         if: ${{ github.event.inputs.mode == 'scan' }}
