@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-02T00:34:39.804450+00:00",
+  "lastScanAt": "2026-12-02T01:45:02.130238+00:00",
   "pushedSignals": [
     {
       "symbol": "TSLAUSDT",
@@ -421,36 +421,66 @@
       "breakoutIndex": 162,
       "breakoutPrice": 0.04497,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "TRXUSDT",
+      "patternType": "ascending_channel",
+      "interval": "1d",
+      "direction": "SHORT",
+      "strength": 84,
+      "detectedAt": "2026-12-02T01:44:53.318002+00:00",
+      "pushedAt": "2026-12-02T01:44:53.318002+00:00",
+      "cooldownUntil": "2026-12-03T01:44:53.318002+00:00",
+      "signalHash": "46477e5cf390f9d0",
+      "endMs": 1793289600000,
+      "breakoutIndex": 207,
+      "breakoutPrice": 0.31277,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "DRAMUSDT",
+      "patternType": "head_shoulders_bottom",
+      "interval": "1h",
+      "direction": "LONG",
+      "strength": 73,
+      "detectedAt": "2026-12-02T01:44:58.039269+00:00",
+      "pushedAt": "2026-12-02T01:44:58.039269+00:00",
+      "cooldownUntil": "2026-12-02T03:44:58.039269+00:00",
+      "signalHash": "2e969de1c2d01b23",
+      "endMs": 1795687200000,
+      "breakoutIndex": 280,
+      "breakoutPrice": 36.43,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 721,
+    "scanned_pairs": 709,
     "failed_pairs": 1,
-    "candidates": 252,
+    "candidates": 251,
     "confirmed": 38,
-    "after_scoring": 10,
+    "after_scoring": 7,
     "after_dedup": 2,
     "pushed": 2,
     "observed": 1,
-    "duration_seconds": 565.1,
+    "duration_seconds": 415.0,
     "source_stats": {
-      "okx": 721
+      "okx": 709
     },
     "health_stats": {
-      "healthy": 693,
-      "sensitive": 28
+      "healthy": 682,
+      "sensitive": 27
     },
     "kill_breakdown": {
       "freshness": 0,
-      "strength": 0,
+      "strength": 2,
       "rr": 2,
       "volume": 0,
       "geometry": 6,
       "trend": 9,
-      "stale": 36,
+      "stale": 37,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
-      "demote_counter1d": 8
+      "demote_counter1d": 9
     }
   },
   "observedSignals": [
@@ -915,6 +945,22 @@
       "endMs": 1793217600000,
       "breakoutIndex": 100,
       "breakoutPrice": 71.21,
+      "reconfirmAt": null,
+      "gate": "trend"
+    },
+    {
+      "symbol": "INTWUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 75,
+      "detectedAt": "2026-12-02T01:45:02.130018+00:00",
+      "pushedAt": "2026-12-02T01:45:02.130018+00:00",
+      "cooldownUntil": "2026-12-02T09:45:02.130018+00:00",
+      "signalHash": "52843db9166a449a",
+      "endMs": 1793217600000,
+      "breakoutIndex": 100,
+      "breakoutPrice": 9.65,
       "reconfirmAt": null,
       "gate": "trend"
     }
