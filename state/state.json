@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-04T22:02:33.976596+00:00",
+  "lastScanAt": "2026-12-04T22:46:30.832703+00:00",
   "pushedSignals": [
     {
       "symbol": "BIGTIMEUSDT",
@@ -679,21 +679,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 768,
+    "scanned_pairs": 764,
     "failed_pairs": 2,
-    "candidates": 258,
-    "confirmed": 41,
+    "candidates": 254,
+    "confirmed": 39,
     "after_scoring": 20,
-    "after_dedup": 2,
-    "pushed": 2,
+    "after_dedup": 0,
+    "pushed": 0,
     "observed": 0,
-    "duration_seconds": 584.6,
+    "duration_seconds": 414.2,
     "source_stats": {
-      "okx": 768
+      "okx": 764
     },
     "health_stats": {
-      "healthy": 739,
-      "sensitive": 29
+      "healthy": 736,
+      "sensitive": 28
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -702,10 +702,10 @@
       "volume": 0,
       "geometry": 3,
       "trend": 6,
-      "stale": 31,
-      "demote_hs_top": 4,
+      "stale": 30,
+      "demote_hs_top": 3,
       "demote_counter1h": 0,
-      "demote_counter1d": 6
+      "demote_counter1d": 5
     }
   },
   "observedSignals": [
