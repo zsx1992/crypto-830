@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-04T01:05:14.630550+00:00",
+  "lastScanAt": "2026-12-04T06:24:25.911266+00:00",
   "pushedSignals": [
     {
       "symbol": "INTWUSDT",
@@ -556,119 +556,54 @@
       "breakoutIndex": 232,
       "breakoutPrice": 623.52,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "POLUSDT",
+      "patternType": "descending_channel",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 69,
+      "detectedAt": "2026-12-04T06:24:20.501576+00:00",
+      "pushedAt": "2026-12-04T06:24:20.501576+00:00",
+      "cooldownUntil": "2026-12-04T06:54:20.501576+00:00",
+      "signalHash": "ee9b7c54d1e1f7e6",
+      "endMs": 1796270400000,
+      "breakoutIndex": 499,
+      "breakoutPrice": 0.07283,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 892,
+    "scanned_pairs": 886,
     "failed_pairs": 2,
-    "candidates": 286,
-    "confirmed": 38,
-    "after_scoring": 12,
-    "after_dedup": 2,
-    "pushed": 2,
+    "candidates": 294,
+    "confirmed": 37,
+    "after_scoring": 7,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 1,
-    "duration_seconds": 678.1,
+    "duration_seconds": 651.5,
     "source_stats": {
-      "okx": 892
+      "okx": 886
     },
     "health_stats": {
-      "healthy": 854,
-      "sensitive": 38
+      "healthy": 853,
+      "sensitive": 33
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 2,
+      "rr": 1,
       "volume": 0,
       "geometry": 5,
-      "trend": 12,
+      "trend": 13,
       "stale": 32,
-      "demote_hs_top": 3,
+      "demote_hs_top": 4,
       "demote_counter1h": 0,
-      "demote_counter1d": 4
+      "demote_counter1d": 7
     }
   },
   "observedSignals": [
-    {
-      "symbol": "SPCXUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "15m",
-      "direction": "LONG",
-      "strength": 84,
-      "detectedAt": "2026-11-27T04:42:06.738482+00:00",
-      "pushedAt": "2026-11-27T04:42:06.738482+00:00",
-      "cooldownUntil": "2026-11-27T05:12:06.738482+00:00",
-      "signalHash": "4f81124ee0ec6742",
-      "endMs": 1795673700000,
-      "breakoutIndex": 585,
-      "breakoutPrice": 131.45,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
-    {
-      "symbol": "MRVLUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 79,
-      "detectedAt": "2026-11-27T04:42:11.663095+00:00",
-      "pushedAt": "2026-11-27T04:42:11.663095+00:00",
-      "cooldownUntil": "2026-11-27T06:42:11.663095+00:00",
-      "signalHash": "654d5804b5acd4ea",
-      "endMs": 1795687200000,
-      "breakoutIndex": 397,
-      "breakoutPrice": 138.85,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
-    {
-      "symbol": "DRAMUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 77,
-      "detectedAt": "2026-11-27T04:42:16.560772+00:00",
-      "pushedAt": "2026-11-27T04:42:16.560772+00:00",
-      "cooldownUntil": "2026-11-27T06:42:16.560772+00:00",
-      "signalHash": "2e969de1c2d01b23",
-      "endMs": 1795687200000,
-      "breakoutIndex": 397,
-      "breakoutPrice": 36.43,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
-    {
-      "symbol": "HOODUSDT",
-      "patternType": "descending_channel",
-      "interval": "4h",
-      "direction": "LONG",
-      "strength": 74,
-      "detectedAt": "2026-11-27T04:42:21.429340+00:00",
-      "pushedAt": "2026-11-27T04:42:21.429340+00:00",
-      "cooldownUntil": "2026-11-27T12:42:21.429340+00:00",
-      "signalHash": "bb390b5a9bbb3822",
-      "endMs": 1795435200000,
-      "breakoutIndex": 298,
-      "breakoutPrice": 68.86,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
-    {
-      "symbol": "ETHFIUSDT",
-      "patternType": "ascending_channel",
-      "interval": "15m",
-      "direction": "SHORT",
-      "strength": 84,
-      "detectedAt": "2026-11-27T05:20:30.400962+00:00",
-      "pushedAt": "2026-11-27T05:20:30.400962+00:00",
-      "cooldownUntil": "2026-11-27T05:50:30.400962+00:00",
-      "signalHash": "28ad52e382205351",
-      "endMs": 1795418100000,
-      "breakoutIndex": 234,
-      "breakoutPrice": 0.4944,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
     {
       "symbol": "LITEUSDT",
       "patternType": "head_shoulders_bottom",
@@ -1036,6 +971,22 @@
       "breakoutPrice": 0.10187,
       "reconfirmAt": null,
       "gate": "demote_counter1d"
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "patternType": "double_bottom",
+      "interval": "1h",
+      "direction": "LONG",
+      "strength": 78,
+      "detectedAt": "2026-12-04T06:24:25.911064+00:00",
+      "pushedAt": "2026-12-04T06:24:25.911064+00:00",
+      "cooldownUntil": "2026-12-04T08:24:25.911064+00:00",
+      "signalHash": "1a2aa3107dd44362",
+      "endMs": 1795489200000,
+      "breakoutIndex": 177,
+      "breakoutPrice": 0.004501,
+      "reconfirmAt": null,
+      "gate": "trend"
     }
   ]
 }
