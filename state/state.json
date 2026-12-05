@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-05T11:19:51.800583+00:00",
+  "lastScanAt": "2026-12-05T13:11:23.857609+00:00",
   "pushedSignals": [
     {
       "symbol": "AVGOUSDT",
@@ -736,36 +736,66 @@
       "breakoutIndex": 197,
       "breakoutPrice": 495.97,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "SKHYNIXUSDT",
+      "patternType": "ascending_channel",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 78,
+      "detectedAt": "2026-12-05T13:11:19.499805+00:00",
+      "pushedAt": "2026-12-05T13:11:19.499805+00:00",
+      "cooldownUntil": "2026-12-05T13:41:19.499805+00:00",
+      "signalHash": "b9069cb2a19c9940",
+      "endMs": 1796222700000,
+      "breakoutIndex": 351,
+      "breakoutPrice": 962.5,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "MINIMAXUSDT",
+      "patternType": "head_shoulders_bottom",
+      "interval": "1h",
+      "direction": "LONG",
+      "strength": 60,
+      "detectedAt": "2026-12-05T13:11:23.857371+00:00",
+      "pushedAt": "2026-12-05T13:11:23.857371+00:00",
+      "cooldownUntil": "2026-12-05T15:11:23.857371+00:00",
+      "signalHash": "e57e13afa03fc453",
+      "endMs": 1795741200000,
+      "breakoutIndex": 197,
+      "breakoutPrice": 13.33,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 865,
+    "scanned_pairs": 867,
     "failed_pairs": 1,
-    "candidates": 250,
-    "confirmed": 44,
-    "after_scoring": 20,
+    "candidates": 251,
+    "confirmed": 42,
+    "after_scoring": 18,
     "after_dedup": 2,
     "pushed": 2,
     "observed": 0,
-    "duration_seconds": 423.0,
+    "duration_seconds": 479.3,
     "source_stats": {
-      "okx": 865
+      "okx": 867
     },
     "health_stats": {
-      "healthy": 831,
+      "healthy": 833,
       "sensitive": 34
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 1,
+      "rr": 2,
       "volume": 0,
       "geometry": 5,
-      "trend": 9,
-      "stale": 35,
+      "trend": 7,
+      "stale": 33,
       "demote_hs_top": 6,
       "demote_counter1h": 0,
-      "demote_counter1d": 3
+      "demote_counter1d": 4
     }
   },
   "observedSignals": [
