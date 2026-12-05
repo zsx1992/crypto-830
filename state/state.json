@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-05T19:41:47.159727+00:00",
+  "lastScanAt": "2026-12-05T21:24:00.935977+00:00",
   "pushedSignals": [
     {
       "symbol": "PENGUUSDT",
@@ -691,36 +691,51 @@
       "breakoutIndex": 189,
       "breakoutPrice": 129.41,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "HUSDT",
+      "patternType": "descending_channel",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 88,
+      "detectedAt": "2026-12-05T21:23:56.607790+00:00",
+      "pushedAt": "2026-12-05T21:23:56.607790+00:00",
+      "cooldownUntil": "2026-12-06T05:23:56.607790+00:00",
+      "signalHash": "818299dd5d58df54",
+      "endMs": 1794009600000,
+      "breakoutIndex": 139,
+      "breakoutPrice": 0.04497,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 855,
+    "scanned_pairs": 847,
     "failed_pairs": 1,
-    "candidates": 245,
-    "confirmed": 37,
+    "candidates": 244,
+    "confirmed": 39,
     "after_scoring": 17,
     "after_dedup": 1,
     "pushed": 1,
-    "observed": 0,
-    "duration_seconds": 636.7,
+    "observed": 1,
+    "duration_seconds": 570.1,
     "source_stats": {
-      "okx": 855
+      "okx": 847
     },
     "health_stats": {
-      "healthy": 823,
-      "sensitive": 32
+      "healthy": 817,
+      "sensitive": 30
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 1,
+      "rr": 2,
       "volume": 0,
       "geometry": 5,
-      "trend": 8,
-      "stale": 29,
+      "trend": 7,
+      "stale": 31,
       "demote_hs_top": 5,
-      "demote_counter1h": 1,
-      "demote_counter1d": 0
+      "demote_counter1h": 2,
+      "demote_counter1d": 1
     }
   },
   "observedSignals": [
@@ -979,6 +994,22 @@
       "breakoutPrice": 175.21,
       "reconfirmAt": null,
       "gate": "demote_hs_top"
+    },
+    {
+      "symbol": "OFCUSDT",
+      "patternType": "head_shoulders_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 78,
+      "detectedAt": "2026-12-05T21:24:00.935776+00:00",
+      "pushedAt": "2026-12-05T21:24:00.935776+00:00",
+      "cooldownUntil": "2026-12-06T05:24:00.935776+00:00",
+      "signalHash": "b76af182f4e173fe",
+      "endMs": 1793808000000,
+      "breakoutIndex": 117,
+      "breakoutPrice": 0.005499,
+      "reconfirmAt": null,
+      "gate": "geometry"
     }
   ]
 }
