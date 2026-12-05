@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-05T02:50:59.583718+00:00",
+  "lastScanAt": "2026-12-05T03:37:34.772994+00:00",
   "pushedSignals": [
     {
       "symbol": "AVGOUSDT",
@@ -694,21 +694,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 856,
+    "scanned_pairs": 874,
     "failed_pairs": 2,
-    "candidates": 234,
-    "confirmed": 43,
+    "candidates": 239,
+    "confirmed": 44,
     "after_scoring": 18,
-    "after_dedup": 4,
-    "pushed": 4,
-    "observed": 1,
-    "duration_seconds": 597.0,
+    "after_dedup": 0,
+    "pushed": 0,
+    "observed": 0,
+    "duration_seconds": 635.3,
     "source_stats": {
-      "okx": 856
+      "okx": 874
     },
     "health_stats": {
-      "healthy": 824,
-      "sensitive": 32
+      "healthy": 839,
+      "sensitive": 35
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -717,8 +717,8 @@
       "volume": 0,
       "geometry": 5,
       "trend": 9,
-      "stale": 28,
-      "demote_hs_top": 5,
+      "stale": 29,
+      "demote_hs_top": 6,
       "demote_counter1h": 0,
       "demote_counter1d": 3
     }
