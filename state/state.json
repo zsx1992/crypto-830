@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-06T20:09:18.404762+00:00",
+  "lastScanAt": "2026-12-06T20:55:05.033003+00:00",
   "pushedSignals": [
     {
       "symbol": "CRWVUSDT",
@@ -799,20 +799,20 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 607,
+    "scanned_pairs": 609,
     "failed_pairs": 1,
-    "candidates": 199,
-    "confirmed": 30,
-    "after_scoring": 10,
-    "after_dedup": 1,
-    "pushed": 1,
-    "observed": 1,
-    "duration_seconds": 449.9,
+    "candidates": 198,
+    "confirmed": 29,
+    "after_scoring": 9,
+    "after_dedup": 0,
+    "pushed": 0,
+    "observed": 0,
+    "duration_seconds": 317.1,
     "source_stats": {
-      "okx": 607
+      "okx": 609
     },
     "health_stats": {
-      "healthy": 588,
+      "healthy": 590,
       "sensitive": 19
     },
     "kill_breakdown": {
@@ -822,7 +822,7 @@
       "volume": 0,
       "geometry": 2,
       "trend": 12,
-      "stale": 28,
+      "stale": 27,
       "demote_hs_top": 3,
       "demote_counter1h": 1,
       "demote_counter1d": 1
