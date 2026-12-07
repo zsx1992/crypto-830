@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-06T20:55:05.033003+00:00",
+  "lastScanAt": "2026-12-07T00:45:49.925992+00:00",
   "pushedSignals": [
-    {
-      "symbol": "CRWVUSDT",
-      "patternType": "double_top",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 65,
-      "detectedAt": "2026-11-29T22:00:12.677166+00:00",
-      "pushedAt": "2026-11-29T22:00:12.677166+00:00",
-      "cooldownUntil": "2026-11-30T06:00:12.677166+00:00",
-      "signalHash": "f8eaab9e9e06e487",
-      "endMs": 1793217600000,
-      "breakoutIndex": 136,
-      "breakoutPrice": 50.71,
-      "reconfirmAt": null
-    },
     {
       "symbol": "HUSDT",
       "patternType": "descending_channel",
@@ -799,21 +784,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 609,
+    "scanned_pairs": 589,
     "failed_pairs": 1,
-    "candidates": 198,
+    "candidates": 196,
     "confirmed": 29,
     "after_scoring": 9,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 317.1,
+    "duration_seconds": 316.0,
     "source_stats": {
-      "okx": 609
+      "okx": 589
     },
     "health_stats": {
-      "healthy": 590,
-      "sensitive": 19
+      "healthy": 572,
+      "sensitive": 17
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -821,10 +806,10 @@
       "rr": 1,
       "volume": 0,
       "geometry": 2,
-      "trend": 12,
-      "stale": 27,
+      "trend": 7,
+      "stale": 28,
       "demote_hs_top": 3,
-      "demote_counter1h": 1,
+      "demote_counter1h": 6,
       "demote_counter1d": 1
     }
   },
