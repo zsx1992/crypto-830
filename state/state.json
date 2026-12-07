@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-07T00:45:49.925992+00:00",
+  "lastScanAt": "2026-12-07T01:55:18.566382+00:00",
   "pushedSignals": [
     {
       "symbol": "HUSDT",
@@ -784,20 +784,20 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 589,
+    "scanned_pairs": 601,
     "failed_pairs": 1,
-    "candidates": 196,
-    "confirmed": 29,
-    "after_scoring": 9,
+    "candidates": 207,
+    "confirmed": 33,
+    "after_scoring": 10,
     "after_dedup": 0,
     "pushed": 0,
-    "observed": 0,
-    "duration_seconds": 316.0,
+    "observed": 2,
+    "duration_seconds": 433.1,
     "source_stats": {
-      "okx": 589
+      "okx": 601
     },
     "health_stats": {
-      "healthy": 572,
+      "healthy": 584,
       "sensitive": 17
     },
     "kill_breakdown": {
@@ -806,10 +806,10 @@
       "rr": 1,
       "volume": 0,
       "geometry": 2,
-      "trend": 7,
-      "stale": 28,
+      "trend": 11,
+      "stale": 32,
       "demote_hs_top": 3,
-      "demote_counter1h": 6,
+      "demote_counter1h": 5,
       "demote_counter1d": 1
     }
   },
@@ -1133,6 +1133,38 @@
       "breakoutPrice": 0.122,
       "reconfirmAt": null,
       "gate": "geometry"
+    },
+    {
+      "symbol": "JUPUSDT",
+      "patternType": "double_top",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 83,
+      "detectedAt": "2026-12-07T01:55:14.153869+00:00",
+      "pushedAt": "2026-12-07T01:55:14.153869+00:00",
+      "cooldownUntil": "2026-12-07T03:55:14.153869+00:00",
+      "signalHash": "d053db13ba118a82",
+      "endMs": 1795784400000,
+      "breakoutIndex": 348,
+      "breakoutPrice": 0.1952,
+      "reconfirmAt": null,
+      "gate": "trend"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "patternType": "descending_channel",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 79,
+      "detectedAt": "2026-12-07T01:55:18.566205+00:00",
+      "pushedAt": "2026-12-07T01:55:18.566205+00:00",
+      "cooldownUntil": "2026-12-07T02:25:18.566205+00:00",
+      "signalHash": "fda862d3d82ec5f5",
+      "endMs": 1796270400000,
+      "breakoutIndex": 229,
+      "breakoutPrice": 0.10144,
+      "reconfirmAt": null,
+      "gate": "trend"
     }
   ]
 }
