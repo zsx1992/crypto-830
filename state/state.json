@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-08T08:45:09.768634+00:00",
+  "lastScanAt": "2026-12-08T13:04:46.303210+00:00",
   "pushedSignals": [
     {
       "symbol": "BCHUSDT",
@@ -841,34 +841,64 @@
       "breakoutIndex": 165,
       "breakoutPrice": 367.42,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "HUSDT",
+      "patternType": "descending_channel",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 85,
+      "detectedAt": "2026-12-08T13:04:36.328399+00:00",
+      "pushedAt": "2026-12-08T13:04:36.328399+00:00",
+      "cooldownUntil": "2026-12-08T21:04:36.328399+00:00",
+      "signalHash": "818299dd5d58df54",
+      "endMs": 1794096000000,
+      "breakoutIndex": 123,
+      "breakoutPrice": 0.04497,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "INTWUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 79,
+      "detectedAt": "2026-12-08T13:04:41.036067+00:00",
+      "pushedAt": "2026-12-08T13:04:41.036067+00:00",
+      "cooldownUntil": "2026-12-08T21:04:41.036067+00:00",
+      "signalHash": "52843db9166a449a",
+      "endMs": 1793217600000,
+      "breakoutIndex": 61,
+      "breakoutPrice": 9.65,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 684,
-    "failed_pairs": 2,
-    "candidates": 222,
-    "confirmed": 24,
-    "after_scoring": 11,
+    "scanned_pairs": 669,
+    "failed_pairs": 1,
+    "candidates": 223,
+    "confirmed": 30,
+    "after_scoring": 16,
     "after_dedup": 2,
     "pushed": 2,
     "observed": 1,
-    "duration_seconds": 481.4,
+    "duration_seconds": 501.6,
     "source_stats": {
-      "okx": 684
+      "okx": 669
     },
     "health_stats": {
-      "healthy": 659,
-      "sensitive": 25
+      "healthy": 648,
+      "sensitive": 21
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 1,
+      "rr": 2,
       "volume": 0,
       "geometry": 1,
-      "trend": 7,
-      "stale": 22,
-      "demote_hs_top": 2,
+      "trend": 8,
+      "stale": 28,
+      "demote_hs_top": 1,
       "demote_counter1h": 0,
       "demote_counter1d": 2
     }
@@ -1335,6 +1365,22 @@
       "endMs": 1795687200000,
       "breakoutIndex": 128,
       "breakoutPrice": 495.97,
+      "reconfirmAt": null,
+      "gate": "trend"
+    },
+    {
+      "symbol": "OPUSDT",
+      "patternType": "ascending_channel",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 76,
+      "detectedAt": "2026-12-08T13:04:46.303002+00:00",
+      "pushedAt": "2026-12-08T13:04:46.303002+00:00",
+      "cooldownUntil": "2026-12-08T15:04:46.303002+00:00",
+      "signalHash": "7f452bacd5a76d84",
+      "endMs": 1796313600000,
+      "breakoutIndex": 313,
+      "breakoutPrice": 0.06397,
       "reconfirmAt": null,
       "gate": "trend"
     }
