@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-08T13:04:46.303210+00:00",
+  "lastScanAt": "2026-12-08T15:50:35.673515+00:00",
   "pushedSignals": [
     {
       "symbol": "BCHUSDT",
@@ -871,36 +871,66 @@
       "breakoutIndex": 61,
       "breakoutPrice": 9.65,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "NBISUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 74,
+      "detectedAt": "2026-12-08T15:50:30.969760+00:00",
+      "pushedAt": "2026-12-08T15:50:30.969760+00:00",
+      "cooldownUntil": "2026-12-08T23:50:30.969760+00:00",
+      "signalHash": "e8c4a6f880655f80",
+      "endMs": 1793217600000,
+      "breakoutIndex": 84,
+      "breakoutPrice": 143.94,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "ZHONGJIUSDT",
+      "patternType": "ascending_channel",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 73,
+      "detectedAt": "2026-12-08T15:50:35.673267+00:00",
+      "pushedAt": "2026-12-08T15:50:35.673267+00:00",
+      "cooldownUntil": "2026-12-08T17:50:35.673267+00:00",
+      "signalHash": "64fc13d0a88eee5a",
+      "endMs": 1796004000000,
+      "breakoutIndex": 217,
+      "breakoutPrice": 76.35,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 669,
+    "scanned_pairs": 663,
     "failed_pairs": 1,
-    "candidates": 223,
+    "candidates": 231,
     "confirmed": 30,
-    "after_scoring": 16,
+    "after_scoring": 14,
     "after_dedup": 2,
     "pushed": 2,
-    "observed": 1,
-    "duration_seconds": 501.6,
+    "observed": 0,
+    "duration_seconds": 341.4,
     "source_stats": {
-      "okx": 669
+      "okx": 663
     },
     "health_stats": {
-      "healthy": 648,
-      "sensitive": 21
+      "healthy": 641,
+      "sensitive": 22
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 2,
       "volume": 0,
-      "geometry": 1,
-      "trend": 8,
-      "stale": 28,
+      "geometry": 2,
+      "trend": 10,
+      "stale": 26,
       "demote_hs_top": 1,
       "demote_counter1h": 0,
-      "demote_counter1d": 2
+      "demote_counter1d": 1
     }
   },
   "observedSignals": [
