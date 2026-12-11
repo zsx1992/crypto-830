@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-11T08:28:18.348843+00:00",
+  "lastScanAt": "2026-12-11T12:19:10.306062+00:00",
   "pushedSignals": [
-    {
-      "symbol": "UNITREEUSDT",
-      "patternType": "descending_channel",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 77,
-      "detectedAt": "2026-12-04T11:27:42.428053+00:00",
-      "pushedAt": "2026-12-04T11:27:42.428053+00:00",
-      "cooldownUntil": "2026-12-04T13:27:42.428053+00:00",
-      "signalHash": "4ffe6d0451f10b64",
-      "endMs": 1796346000000,
-      "breakoutIndex": 390,
-      "breakoutPrice": 107.98,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "INITUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 74,
-      "detectedAt": "2026-12-04T11:27:47.638257+00:00",
-      "pushedAt": "2026-12-04T11:27:47.638257+00:00",
-      "cooldownUntil": "2026-12-04T13:27:47.638257+00:00",
-      "signalHash": "b6f59a2486fbf366",
-      "endMs": 1795600800000,
-      "breakoutIndex": 204,
-      "breakoutPrice": 0.10187,
-      "reconfirmAt": null
-    },
     {
       "symbol": "ENAUSDT",
       "patternType": "descending_channel",
@@ -1066,36 +1036,51 @@
       "breakoutIndex": 382,
       "breakoutPrice": 2.688,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "CASHCATUSDT",
+      "patternType": "head_shoulders_bottom",
+      "interval": "15m",
+      "direction": "LONG",
+      "strength": 72,
+      "detectedAt": "2026-12-11T12:19:10.305820+00:00",
+      "pushedAt": "2026-12-11T12:19:10.305820+00:00",
+      "cooldownUntil": "2026-12-11T12:49:10.305820+00:00",
+      "signalHash": "d2f1795a9fcafbc9",
+      "endMs": 1796817600000,
+      "breakoutIndex": 409,
+      "breakoutPrice": 0.04928,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 668,
-    "failed_pairs": 2,
-    "candidates": 209,
-    "confirmed": 27,
-    "after_scoring": 13,
+    "scanned_pairs": 685,
+    "failed_pairs": 3,
+    "candidates": 210,
+    "confirmed": 31,
+    "after_scoring": 18,
     "after_dedup": 1,
     "pushed": 1,
     "observed": 0,
-    "duration_seconds": 333.4,
+    "duration_seconds": 512.6,
     "source_stats": {
-      "okx": 668
+      "okx": 685
     },
     "health_stats": {
-      "healthy": 640,
-      "sensitive": 28
+      "healthy": 662,
+      "sensitive": 23
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 1,
       "volume": 0,
-      "geometry": 4,
-      "trend": 6,
-      "stale": 24,
+      "geometry": 3,
+      "trend": 4,
+      "stale": 26,
       "demote_hs_top": 2,
-      "demote_counter1h": 0,
-      "demote_counter1d": 1
+      "demote_counter1h": 1,
+      "demote_counter1d": 2
     }
   },
   "observedSignals": [
