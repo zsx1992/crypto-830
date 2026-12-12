@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-12T06:07:41.362454+00:00",
+  "lastScanAt": "2026-12-12T11:36:36.521814+00:00",
   "pushedSignals": [
-    {
-      "symbol": "AMDUSDT",
-      "patternType": "ascending_channel",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 72,
-      "detectedAt": "2026-12-05T11:19:48.004011+00:00",
-      "pushedAt": "2026-12-05T11:19:48.004011+00:00",
-      "cooldownUntil": "2026-12-05T13:19:48.004011+00:00",
-      "signalHash": "8de3d7b403c7fb39",
-      "endMs": 1796299200000,
-      "breakoutIndex": 378,
-      "breakoutPrice": 450.14,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "LITEUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 70,
-      "detectedAt": "2026-12-05T11:19:51.800371+00:00",
-      "pushedAt": "2026-12-05T11:19:51.800371+00:00",
-      "cooldownUntil": "2026-12-05T13:19:51.800371+00:00",
-      "signalHash": "516d0adc77c33d2f",
-      "endMs": 1795687200000,
-      "breakoutIndex": 197,
-      "breakoutPrice": 495.97,
-      "reconfirmAt": null
-    },
     {
       "symbol": "SKHYNIXUSDT",
       "patternType": "ascending_channel",
@@ -916,23 +886,53 @@
       "breakoutIndex": 255,
       "breakoutPrice": 0.003234,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "patternType": "rectangle",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 76,
+      "detectedAt": "2026-12-12T11:36:31.849654+00:00",
+      "pushedAt": "2026-12-12T11:36:31.849654+00:00",
+      "cooldownUntil": "2026-12-12T13:36:31.849654+00:00",
+      "signalHash": "62975853b3eae135",
+      "endMs": 1796227200000,
+      "breakoutIndex": 179,
+      "breakoutPrice": 47.3,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "INTCUSDT",
+      "patternType": "ascending_channel",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 71,
+      "detectedAt": "2026-12-12T11:36:36.521518+00:00",
+      "pushedAt": "2026-12-12T11:36:36.521518+00:00",
+      "cooldownUntil": "2026-12-12T13:36:36.521518+00:00",
+      "signalHash": "f3f60db35ba8735e",
+      "endMs": 1796360400000,
+      "breakoutIndex": 210,
+      "breakoutPrice": 58.93,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 664,
+    "scanned_pairs": 606,
     "failed_pairs": 2,
-    "candidates": 206,
-    "confirmed": 33,
-    "after_scoring": 17,
+    "candidates": 179,
+    "confirmed": 26,
+    "after_scoring": 15,
     "after_dedup": 2,
     "pushed": 2,
-    "observed": 1,
-    "duration_seconds": 482.2,
+    "observed": 0,
+    "duration_seconds": 329.9,
     "source_stats": {
-      "okx": 664
+      "okx": 606
     },
     "health_stats": {
-      "healthy": 640,
+      "healthy": 582,
       "sensitive": 24
     },
     "kill_breakdown": {
@@ -940,11 +940,11 @@
       "strength": 0,
       "rr": 2,
       "volume": 0,
-      "geometry": 4,
-      "trend": 5,
-      "stale": 28,
-      "demote_hs_top": 2,
-      "demote_counter1h": 1,
+      "geometry": 3,
+      "trend": 3,
+      "stale": 22,
+      "demote_hs_top": 1,
+      "demote_counter1h": 0,
       "demote_counter1d": 2
     }
   },
