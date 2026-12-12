@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-12T11:36:36.521814+00:00",
+  "lastScanAt": "2026-12-12T17:56:04.873907+00:00",
   "pushedSignals": [
-    {
-      "symbol": "SKHYNIXUSDT",
-      "patternType": "ascending_channel",
-      "interval": "15m",
-      "direction": "SHORT",
-      "strength": 78,
-      "detectedAt": "2026-12-05T13:11:19.499805+00:00",
-      "pushedAt": "2026-12-05T13:11:19.499805+00:00",
-      "cooldownUntil": "2026-12-05T13:41:19.499805+00:00",
-      "signalHash": "b9069cb2a19c9940",
-      "endMs": 1796222700000,
-      "breakoutIndex": 351,
-      "breakoutPrice": 962.5,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "MINIMAXUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 60,
-      "detectedAt": "2026-12-05T13:11:23.857371+00:00",
-      "pushedAt": "2026-12-05T13:11:23.857371+00:00",
-      "cooldownUntil": "2026-12-05T15:11:23.857371+00:00",
-      "signalHash": "e57e13afa03fc453",
-      "endMs": 1795741200000,
-      "breakoutIndex": 197,
-      "breakoutPrice": 13.33,
-      "reconfirmAt": null
-    },
     {
       "symbol": "SAMSUNGUSDT",
       "patternType": "head_shoulders_bottom",
@@ -919,32 +889,32 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 606,
+    "scanned_pairs": 508,
     "failed_pairs": 2,
-    "candidates": 179,
-    "confirmed": 26,
-    "after_scoring": 15,
-    "after_dedup": 2,
-    "pushed": 2,
-    "observed": 0,
-    "duration_seconds": 329.9,
+    "candidates": 151,
+    "confirmed": 20,
+    "after_scoring": 10,
+    "after_dedup": 0,
+    "pushed": 0,
+    "observed": 1,
+    "duration_seconds": 284.4,
     "source_stats": {
-      "okx": 606
+      "okx": 508
     },
     "health_stats": {
-      "healthy": 582,
-      "sensitive": 24
+      "healthy": 487,
+      "sensitive": 21
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 2,
+      "rr": 1,
       "volume": 0,
       "geometry": 3,
-      "trend": 3,
-      "stale": 22,
+      "trend": 2,
+      "stale": 18,
       "demote_hs_top": 1,
-      "demote_counter1h": 0,
+      "demote_counter1h": 1,
       "demote_counter1d": 2
     }
   },
@@ -1554,6 +1524,22 @@
       "endMs": 1796198400000,
       "breakoutIndex": 184,
       "breakoutPrice": 56136.4,
+      "reconfirmAt": null,
+      "gate": "trend"
+    },
+    {
+      "symbol": "XPLUSDT",
+      "patternType": "descending_channel",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 76,
+      "detectedAt": "2026-12-12T17:56:04.873681+00:00",
+      "pushedAt": "2026-12-12T17:56:04.873681+00:00",
+      "cooldownUntil": "2026-12-12T19:56:04.873681+00:00",
+      "signalHash": "7d5daf20ae9a9499",
+      "endMs": 1796378400000,
+      "breakoutIndex": 212,
+      "breakoutPrice": 0.03192,
       "reconfirmAt": null,
       "gate": "trend"
     }
