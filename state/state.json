@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-13T07:29:04.604229+00:00",
+  "lastScanAt": "2026-12-13T10:11:36.540673+00:00",
   "pushedSignals": [
-    {
-      "symbol": "MUUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 74,
-      "detectedAt": "2026-12-06T09:37:11.286721+00:00",
-      "pushedAt": "2026-12-06T09:37:11.286721+00:00",
-      "cooldownUntil": "2026-12-06T11:37:11.286721+00:00",
-      "signalHash": "0ad25ec3e945c976",
-      "endMs": 1795687200000,
-      "breakoutIndex": 175,
-      "breakoutPrice": 623.52,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "SKHYUSDT",
-      "patternType": "ascending_channel",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 69,
-      "detectedAt": "2026-12-06T09:37:15.785423+00:00",
-      "pushedAt": "2026-12-06T09:37:15.785423+00:00",
-      "cooldownUntil": "2026-12-06T11:37:15.785423+00:00",
-      "signalHash": "86635c2c1bf6121a",
-      "endMs": 1796346000000,
-      "breakoutIndex": 345,
-      "breakoutPrice": 134.17,
-      "reconfirmAt": null
-    },
     {
       "symbol": "ANTHROPICUSDT",
       "patternType": "ascending_channel",
@@ -844,21 +814,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 464,
+    "scanned_pairs": 454,
     "failed_pairs": 2,
-    "candidates": 146,
-    "confirmed": 20,
-    "after_scoring": 9,
-    "after_dedup": 1,
-    "pushed": 1,
-    "observed": 2,
-    "duration_seconds": 321.2,
+    "candidates": 144,
+    "confirmed": 18,
+    "after_scoring": 8,
+    "after_dedup": 0,
+    "pushed": 0,
+    "observed": 1,
+    "duration_seconds": 307.2,
     "source_stats": {
-      "okx": 464
+      "okx": 454
     },
     "health_stats": {
-      "healthy": 447,
-      "sensitive": 17
+      "healthy": 439,
+      "sensitive": 15
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -867,29 +837,13 @@
       "volume": 0,
       "geometry": 2,
       "trend": 5,
-      "stale": 16,
+      "stale": 15,
       "demote_hs_top": 0,
       "demote_counter1h": 0,
-      "demote_counter1d": 1
+      "demote_counter1d": 0
     }
   },
   "observedSignals": [
-    {
-      "symbol": "SAMSUNGUSDT",
-      "patternType": "head_shoulders_top",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 82,
-      "detectedAt": "2026-12-06T09:37:19.855068+00:00",
-      "pushedAt": "2026-12-06T09:37:19.855068+00:00",
-      "cooldownUntil": "2026-12-06T17:37:19.855068+00:00",
-      "signalHash": "81808b56281f34e0",
-      "endMs": 1793592000000,
-      "breakoutIndex": 105,
-      "breakoutPrice": 157.14,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
     {
       "symbol": "PENGUUSDT",
       "patternType": "descending_channel",
@@ -1543,6 +1497,22 @@
       "endMs": 1796490000000,
       "breakoutIndex": 253,
       "breakoutPrice": 24.66,
+      "reconfirmAt": null,
+      "gate": "trend"
+    },
+    {
+      "symbol": "SNDKUSDT",
+      "patternType": "double_top",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 76,
+      "detectedAt": "2026-12-13T10:11:36.540475+00:00",
+      "pushedAt": "2026-12-13T10:11:36.540475+00:00",
+      "cooldownUntil": "2026-12-13T12:11:36.540475+00:00",
+      "signalHash": "8cf4a6688e608116",
+      "endMs": 1796580000000,
+      "breakoutIndex": 259,
+      "breakoutPrice": 90.99,
       "reconfirmAt": null,
       "gate": "trend"
     }
