@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-14T13:13:12.505646+00:00",
+  "lastScanAt": "2026-12-14T17:54:21.892585+00:00",
   "pushedSignals": [
-    {
-      "symbol": "DOGEUSDT",
-      "patternType": "double_top",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 57,
-      "detectedAt": "2026-12-07T14:01:48.772605+00:00",
-      "pushedAt": "2026-12-07T14:01:48.772605+00:00",
-      "cooldownUntil": "2026-12-07T22:01:48.772605+00:00",
-      "signalHash": "555e47118442ea14",
-      "endMs": 1793289600000,
-      "breakoutIndex": 90,
-      "breakoutPrice": 0.07372,
-      "reconfirmAt": null
-    },
     {
       "symbol": "SNXXUSDT",
       "patternType": "double_top",
@@ -781,23 +766,38 @@
       "breakoutIndex": 395,
       "breakoutPrice": 0.8092,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "BCHUSDT",
+      "patternType": "rising_wedge",
+      "interval": "1d",
+      "direction": "SHORT",
+      "strength": 59,
+      "detectedAt": "2026-12-14T17:54:21.892371+00:00",
+      "pushedAt": "2026-12-14T17:54:21.892371+00:00",
+      "cooldownUntil": "2026-12-15T17:54:21.892371+00:00",
+      "signalHash": "0f1681a7045778d8",
+      "endMs": 1793808000000,
+      "breakoutIndex": 200,
+      "breakoutPrice": 268.57,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 531,
-    "failed_pairs": 3,
-    "candidates": 161,
-    "confirmed": 16,
-    "after_scoring": 8,
+    "scanned_pairs": 616,
+    "failed_pairs": 6,
+    "candidates": 181,
+    "confirmed": 22,
+    "after_scoring": 7,
     "after_dedup": 1,
     "pushed": 1,
-    "observed": 1,
-    "duration_seconds": 407.1,
+    "observed": 0,
+    "duration_seconds": 462.6,
     "source_stats": {
-      "okx": 531
+      "okx": 616
     },
     "health_stats": {
-      "healthy": 504,
+      "healthy": 589,
       "sensitive": 27
     },
     "kill_breakdown": {
@@ -805,31 +805,15 @@
       "strength": 1,
       "rr": 1,
       "volume": 0,
-      "geometry": 2,
-      "trend": 2,
-      "stale": 14,
+      "geometry": 3,
+      "trend": 7,
+      "stale": 20,
       "demote_hs_top": 1,
-      "demote_counter1h": 0,
+      "demote_counter1h": 1,
       "demote_counter1d": 1
     }
   },
   "observedSignals": [
-    {
-      "symbol": "AAVEUSDT",
-      "patternType": "descending_channel",
-      "interval": "15m",
-      "direction": "SHORT",
-      "strength": 80,
-      "detectedAt": "2026-12-07T14:01:53.154239+00:00",
-      "pushedAt": "2026-12-07T14:01:53.154239+00:00",
-      "cooldownUntil": "2026-12-07T14:31:53.154239+00:00",
-      "signalHash": "c6e48a4724c69bdb",
-      "endMs": 1796272200000,
-      "breakoutIndex": 181,
-      "breakoutPrice": 92.61,
-      "reconfirmAt": null,
-      "gate": "demote_counter1h"
-    },
     {
       "symbol": "SNXXUSDT",
       "patternType": "double_top",
