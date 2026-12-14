@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-14T08:23:54.590791+00:00",
+  "lastScanAt": "2026-12-14T13:13:12.505646+00:00",
   "pushedSignals": [
-    {
-      "symbol": "AVGOUSDT",
-      "patternType": "double_top",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 83,
-      "detectedAt": "2026-12-07T09:05:38.068129+00:00",
-      "pushedAt": "2026-12-07T09:05:38.068129+00:00",
-      "cooldownUntil": "2026-12-07T17:05:38.068129+00:00",
-      "signalHash": "c62c69d8be6c90c4",
-      "endMs": 1795089600000,
-      "breakoutIndex": 198,
-      "breakoutPrice": 316.0,
-      "reconfirmAt": null
-    },
     {
       "symbol": "DOGEUSDT",
       "patternType": "double_top",
@@ -781,24 +766,39 @@
       "breakoutIndex": 594,
       "breakoutPrice": 145.25,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "patternType": "double_bottom",
+      "interval": "1h",
+      "direction": "LONG",
+      "strength": 87,
+      "detectedAt": "2026-12-14T13:13:07.167462+00:00",
+      "pushedAt": "2026-12-14T13:13:07.167462+00:00",
+      "cooldownUntil": "2026-12-14T15:13:07.167462+00:00",
+      "signalHash": "1cd89342dc947b47",
+      "endMs": 1796972400000,
+      "breakoutIndex": 395,
+      "breakoutPrice": 0.8092,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 527,
+    "scanned_pairs": 531,
     "failed_pairs": 3,
-    "candidates": 151,
+    "candidates": 161,
     "confirmed": 16,
-    "after_scoring": 9,
+    "after_scoring": 8,
     "after_dedup": 1,
     "pushed": 1,
     "observed": 1,
-    "duration_seconds": 347.7,
+    "duration_seconds": 407.1,
     "source_stats": {
-      "okx": 527
+      "okx": 531
     },
     "health_stats": {
-      "healthy": 498,
-      "sensitive": 29
+      "healthy": 504,
+      "sensitive": 27
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -806,62 +806,14 @@
       "rr": 1,
       "volume": 0,
       "geometry": 2,
-      "trend": 1,
-      "stale": 13,
+      "trend": 2,
+      "stale": 14,
       "demote_hs_top": 1,
       "demote_counter1h": 0,
       "demote_counter1d": 1
     }
   },
   "observedSignals": [
-    {
-      "symbol": "UNIUSDT",
-      "patternType": "descending_channel",
-      "interval": "15m",
-      "direction": "SHORT",
-      "strength": 77,
-      "detectedAt": "2026-12-07T09:05:43.718726+00:00",
-      "pushedAt": "2026-12-07T09:05:43.718726+00:00",
-      "cooldownUntil": "2026-12-07T09:35:43.718726+00:00",
-      "signalHash": "b5a047442e4c349f",
-      "endMs": 1796263200000,
-      "breakoutIndex": 201,
-      "breakoutPrice": 4.611,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
-    {
-      "symbol": "JUPUSDT",
-      "patternType": "double_top",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 77,
-      "detectedAt": "2026-12-07T09:05:48.283311+00:00",
-      "pushedAt": "2026-12-07T09:05:48.283311+00:00",
-      "cooldownUntil": "2026-12-07T11:05:48.283311+00:00",
-      "signalHash": "d053db13ba118a82",
-      "endMs": 1796148000000,
-      "breakoutIndex": 293,
-      "breakoutPrice": 0.228,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "patternType": "descending_channel",
-      "interval": "15m",
-      "direction": "SHORT",
-      "strength": 80,
-      "detectedAt": "2026-12-07T11:17:29.578478+00:00",
-      "pushedAt": "2026-12-07T11:17:29.578478+00:00",
-      "cooldownUntil": "2026-12-07T11:47:29.578478+00:00",
-      "signalHash": "9637e0b1b478bad4",
-      "endMs": 1796263200000,
-      "breakoutIndex": 192,
-      "breakoutPrice": 57510.5,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
     {
       "symbol": "AAVEUSDT",
       "patternType": "descending_channel",
@@ -1453,6 +1405,22 @@
       "breakoutPrice": 395.61,
       "reconfirmAt": null,
       "gate": "demote_hs_top"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "patternType": "ascending_channel",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 72,
+      "detectedAt": "2026-12-14T13:13:12.505420+00:00",
+      "pushedAt": "2026-12-14T13:13:12.505420+00:00",
+      "cooldownUntil": "2026-12-14T13:43:12.505420+00:00",
+      "signalHash": "2e1769467056fb16",
+      "endMs": 1797052500000,
+      "breakoutIndex": 391,
+      "breakoutPrice": 4.4374,
+      "reconfirmAt": null,
+      "gate": "trend"
     }
   ]
 }
