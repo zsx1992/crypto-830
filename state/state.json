@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-16T22:04:24.386447+00:00",
+  "lastScanAt": "2026-12-16T23:27:26.337692+00:00",
   "pushedSignals": [
     {
       "symbol": "AVGOUSDT",
@@ -616,24 +616,54 @@
       "breakoutIndex": 224,
       "breakoutPrice": 718.75,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "PENGUUSDT",
+      "patternType": "double_top",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 80,
+      "detectedAt": "2026-12-16T23:27:22.578240+00:00",
+      "pushedAt": "2026-12-16T23:27:22.578240+00:00",
+      "cooldownUntil": "2026-12-17T01:27:22.578240+00:00",
+      "signalHash": "e924774a04c4d135",
+      "endMs": 1796220000000,
+      "breakoutIndex": 69,
+      "breakoutPrice": 0.004249,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "PLTRUSDT",
+      "patternType": "head_shoulders_bottom",
+      "interval": "4h",
+      "direction": "LONG",
+      "strength": 71,
+      "detectedAt": "2026-12-16T23:27:26.337454+00:00",
+      "pushedAt": "2026-12-16T23:27:26.337454+00:00",
+      "cooldownUntil": "2026-12-17T07:27:26.337454+00:00",
+      "signalHash": "d0b69bfa9f158437",
+      "endMs": 1796068800000,
+      "breakoutIndex": 207,
+      "breakoutPrice": 180.47,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
     "scanned_pairs": 683,
     "failed_pairs": 3,
-    "candidates": 189,
-    "confirmed": 22,
-    "after_scoring": 13,
+    "candidates": 193,
+    "confirmed": 24,
+    "after_scoring": 16,
     "after_dedup": 2,
     "pushed": 2,
     "observed": 0,
-    "duration_seconds": 494.2,
+    "duration_seconds": 357.5,
     "source_stats": {
       "okx": 683
     },
     "health_stats": {
-      "healthy": 655,
-      "sensitive": 28
+      "healthy": 654,
+      "sensitive": 29
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -641,8 +671,8 @@
       "rr": 1,
       "volume": 0,
       "geometry": 2,
-      "trend": 3,
-      "stale": 20,
+      "trend": 2,
+      "stale": 23,
       "demote_hs_top": 2,
       "demote_counter1h": 0,
       "demote_counter1d": 0
