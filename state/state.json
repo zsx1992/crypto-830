@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-16T16:58:02.148015+00:00",
+  "lastScanAt": "2026-12-16T18:18:34.599176+00:00",
   "pushedSignals": [
     {
       "symbol": "MUUUSDT",
@@ -636,19 +636,19 @@
   "scanStats": {
     "scanned_pairs": 673,
     "failed_pairs": 3,
-    "candidates": 184,
-    "confirmed": 27,
-    "after_scoring": 17,
-    "after_dedup": 2,
-    "pushed": 2,
+    "candidates": 182,
+    "confirmed": 21,
+    "after_scoring": 12,
+    "after_dedup": 0,
+    "pushed": 0,
     "observed": 1,
-    "duration_seconds": 401.8,
+    "duration_seconds": 511.3,
     "source_stats": {
       "okx": 673
     },
     "health_stats": {
-      "healthy": 648,
-      "sensitive": 25
+      "healthy": 645,
+      "sensitive": 28
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -657,10 +657,10 @@
       "volume": 0,
       "geometry": 2,
       "trend": 4,
-      "stale": 24,
+      "stale": 18,
       "demote_hs_top": 1,
       "demote_counter1h": 0,
-      "demote_counter1d": 1
+      "demote_counter1d": 0
     }
   },
   "observedSignals": [
@@ -1125,6 +1125,22 @@
       "endMs": 1782921600000,
       "breakoutIndex": 92,
       "breakoutPrice": 325.16,
+      "reconfirmAt": null,
+      "gate": "trend"
+    },
+    {
+      "symbol": "RKLBUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 64,
+      "detectedAt": "2026-12-16T18:18:34.598993+00:00",
+      "pushedAt": "2026-12-16T18:18:34.598993+00:00",
+      "cooldownUntil": "2026-12-17T02:18:34.598993+00:00",
+      "signalHash": "435b23efdf2f83b3",
+      "endMs": 1796904000000,
+      "breakoutIndex": 298,
+      "breakoutPrice": 51.65,
       "reconfirmAt": null,
       "gate": "trend"
     }
