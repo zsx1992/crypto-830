@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-17T03:00:17.549252+00:00",
+  "lastScanAt": "2026-12-17T05:12:25.872837+00:00",
   "pushedSignals": [
     {
       "symbol": "DRAMUSDT",
@@ -634,21 +634,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 699,
+    "scanned_pairs": 687,
     "failed_pairs": 3,
-    "candidates": 205,
-    "confirmed": 20,
+    "candidates": 202,
+    "confirmed": 21,
     "after_scoring": 14,
-    "after_dedup": 2,
-    "pushed": 2,
-    "observed": 2,
-    "duration_seconds": 575.8,
+    "after_dedup": 0,
+    "pushed": 0,
+    "observed": 1,
+    "duration_seconds": 390.6,
     "source_stats": {
-      "okx": 699
+      "okx": 687
     },
     "health_stats": {
-      "healthy": 670,
-      "sensitive": 29
+      "healthy": 655,
+      "sensitive": 32
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -656,9 +656,9 @@
       "rr": 1,
       "volume": 0,
       "geometry": 1,
-      "trend": 1,
-      "stale": 19,
-      "demote_hs_top": 2,
+      "trend": 3,
+      "stale": 20,
+      "demote_hs_top": 1,
       "demote_counter1h": 0,
       "demote_counter1d": 0
     }
@@ -1127,6 +1127,22 @@
       "breakoutPrice": 44.02,
       "reconfirmAt": null,
       "gate": "demote_hs_top"
+    },
+    {
+      "symbol": "PENGUUSDT",
+      "patternType": "double_top",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 77,
+      "detectedAt": "2026-12-17T05:12:25.872653+00:00",
+      "pushedAt": "2026-12-17T05:12:25.872653+00:00",
+      "cooldownUntil": "2026-12-17T07:12:25.872653+00:00",
+      "signalHash": "e924774a04c4d135",
+      "endMs": 1796220000000,
+      "breakoutIndex": 63,
+      "breakoutPrice": 0.004249,
+      "reconfirmAt": null,
+      "gate": "trend"
     }
   ]
 }
