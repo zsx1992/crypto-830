@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-17T12:46:19.277637+00:00",
+  "lastScanAt": "2026-12-17T15:21:42.351877+00:00",
   "pushedSignals": [
     {
       "symbol": "QCOMUSDT",
@@ -589,33 +589,33 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 707,
+    "scanned_pairs": 721,
     "failed_pairs": 1,
-    "candidates": 203,
-    "confirmed": 21,
+    "candidates": 197,
+    "confirmed": 20,
     "after_scoring": 11,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 521.5,
+    "duration_seconds": 393.3,
     "source_stats": {
-      "okx": 707
+      "okx": 721
     },
     "health_stats": {
-      "healthy": 676,
+      "healthy": 690,
       "sensitive": 31
     },
     "kill_breakdown": {
       "freshness": 0,
-      "strength": 0,
+      "strength": 1,
       "rr": 1,
       "volume": 0,
-      "geometry": 3,
-      "trend": 3,
-      "stale": 19,
+      "geometry": 1,
+      "trend": 2,
+      "stale": 18,
       "demote_hs_top": 2,
       "demote_counter1h": 0,
-      "demote_counter1d": 1
+      "demote_counter1d": 2
     }
   },
   "observedSignals": [
