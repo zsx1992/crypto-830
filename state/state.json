@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-17T15:21:42.351877+00:00",
+  "lastScanAt": "2026-12-17T17:03:35.897948+00:00",
   "pushedSignals": [
-    {
-      "symbol": "QCOMUSDT",
-      "patternType": "double_top",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 71,
-      "detectedAt": "2026-12-10T16:42:18.323095+00:00",
-      "pushedAt": "2026-12-10T16:42:18.323095+00:00",
-      "cooldownUntil": "2026-12-11T00:42:18.323095+00:00",
-      "signalHash": "24f2932f89409c05",
-      "endMs": 1793822400000,
-      "breakoutIndex": 85,
-      "breakoutPrice": 157.35,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "IRENUSDT",
-      "patternType": "double_top",
-      "interval": "1d",
-      "direction": "SHORT",
-      "strength": 69,
-      "detectedAt": "2026-12-10T16:42:22.273056+00:00",
-      "pushedAt": "2026-12-10T16:42:22.273056+00:00",
-      "cooldownUntil": "2026-12-11T16:42:22.273056+00:00",
-      "signalHash": "0c727222b9277186",
-      "endMs": 1790092800000,
-      "breakoutIndex": 127,
-      "breakoutPrice": 33.99,
-      "reconfirmAt": null
-    },
     {
       "symbol": "XAUUSDT",
       "patternType": "ascending_channel",
@@ -586,71 +556,69 @@
       "breakoutIndex": 192,
       "breakoutPrice": 0.31277,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "ZKUSDT",
+      "patternType": "descending_channel",
+      "interval": "4h",
+      "direction": "LONG",
+      "strength": 79,
+      "detectedAt": "2026-12-17T17:03:22.216928+00:00",
+      "pushedAt": "2026-12-17T17:03:22.216928+00:00",
+      "cooldownUntil": "2026-12-18T01:03:22.216928+00:00",
+      "signalHash": "fe3bd06b5e64a601",
+      "endMs": 1796083200000,
+      "breakoutIndex": 213,
+      "breakoutPrice": 0.006131,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "IRENUSDT",
+      "patternType": "double_top",
+      "interval": "1d",
+      "direction": "SHORT",
+      "strength": 70,
+      "detectedAt": "2026-12-17T17:03:26.012663+00:00",
+      "pushedAt": "2026-12-17T17:03:26.012663+00:00",
+      "cooldownUntil": "2026-12-18T17:03:26.012663+00:00",
+      "signalHash": "0c727222b9277186",
+      "endMs": 1790092800000,
+      "breakoutIndex": 127,
+      "breakoutPrice": 33.99,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 721,
+    "scanned_pairs": 729,
     "failed_pairs": 1,
-    "candidates": 197,
-    "confirmed": 20,
-    "after_scoring": 11,
-    "after_dedup": 0,
-    "pushed": 0,
-    "observed": 0,
-    "duration_seconds": 393.3,
+    "candidates": 195,
+    "confirmed": 24,
+    "after_scoring": 12,
+    "after_dedup": 2,
+    "pushed": 2,
+    "observed": 2,
+    "duration_seconds": 377.8,
     "source_stats": {
-      "okx": 721
+      "okx": 729
     },
     "health_stats": {
-      "healthy": 690,
-      "sensitive": 31
+      "healthy": 701,
+      "sensitive": 28
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 1,
       "rr": 1,
       "volume": 0,
-      "geometry": 1,
+      "geometry": 3,
       "trend": 2,
-      "stale": 18,
+      "stale": 20,
       "demote_hs_top": 2,
       "demote_counter1h": 0,
-      "demote_counter1d": 2
+      "demote_counter1d": 3
     }
   },
   "observedSignals": [
-    {
-      "symbol": "ZKUSDT",
-      "patternType": "descending_channel",
-      "interval": "4h",
-      "direction": "LONG",
-      "strength": 74,
-      "detectedAt": "2026-12-10T16:42:26.762990+00:00",
-      "pushedAt": "2026-12-10T16:42:26.762990+00:00",
-      "cooldownUntil": "2026-12-11T00:42:26.762990+00:00",
-      "signalHash": "fe3bd06b5e64a601",
-      "endMs": 1796083200000,
-      "breakoutIndex": 255,
-      "breakoutPrice": 0.006131,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
-    {
-      "symbol": "CASHCATUSDT",
-      "patternType": "head_shoulders_top",
-      "interval": "15m",
-      "direction": "SHORT",
-      "strength": 74,
-      "detectedAt": "2026-12-10T16:42:32.261012+00:00",
-      "pushedAt": "2026-12-10T16:42:32.261012+00:00",
-      "cooldownUntil": "2026-12-10T17:12:32.261012+00:00",
-      "signalHash": "585da47702ea0f47",
-      "endMs": 1796909400000,
-      "breakoutIndex": 592,
-      "breakoutPrice": 0.05071,
-      "reconfirmAt": null,
-      "gate": "demote_hs_top"
-    },
     {
       "symbol": "CASHCATUSDT",
       "patternType": "head_shoulders_bottom",
@@ -1098,6 +1066,38 @@
       "breakoutPrice": 2.688,
       "reconfirmAt": null,
       "gate": "trend"
+    },
+    {
+      "symbol": "TIAUSDT",
+      "patternType": "descending_channel",
+      "interval": "15m",
+      "direction": "LONG",
+      "strength": 65,
+      "detectedAt": "2026-12-17T17:03:31.138365+00:00",
+      "pushedAt": "2026-12-17T17:03:31.138365+00:00",
+      "cooldownUntil": "2026-12-17T17:33:31.138365+00:00",
+      "signalHash": "a35eb47143ef6588",
+      "endMs": 1797179400000,
+      "breakoutIndex": 253,
+      "breakoutPrice": 0.2405,
+      "reconfirmAt": null,
+      "gate": "demote_counter1d"
+    },
+    {
+      "symbol": "MONUSDT",
+      "patternType": "double_bottom",
+      "interval": "15m",
+      "direction": "LONG",
+      "strength": 64,
+      "detectedAt": "2026-12-17T17:03:35.897776+00:00",
+      "pushedAt": "2026-12-17T17:03:35.897776+00:00",
+      "cooldownUntil": "2026-12-17T17:33:35.897776+00:00",
+      "signalHash": "fbc81e924df850a8",
+      "endMs": 1797438600000,
+      "breakoutIndex": 598,
+      "breakoutPrice": 0.007674,
+      "reconfirmAt": null,
+      "gate": "demote_counter1d"
     }
   ]
 }
