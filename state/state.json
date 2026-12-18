@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-18T07:59:26.164902+00:00",
+  "lastScanAt": "2026-12-18T13:14:35.570584+00:00",
   "pushedSignals": [
-    {
-      "symbol": "NEARUSDT",
-      "patternType": "double_top",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 64,
-      "detectedAt": "2026-12-11T08:28:18.348605+00:00",
-      "pushedAt": "2026-12-11T08:28:18.348605+00:00",
-      "cooldownUntil": "2026-12-11T10:28:18.348605+00:00",
-      "signalHash": "ec40ac5c3eec1575",
-      "endMs": 1796720400000,
-      "breakoutIndex": 382,
-      "breakoutPrice": 2.688,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "CASHCATUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "15m",
-      "direction": "LONG",
-      "strength": 72,
-      "detectedAt": "2026-12-11T12:19:10.305820+00:00",
-      "pushedAt": "2026-12-11T12:19:10.305820+00:00",
-      "cooldownUntil": "2026-12-11T12:49:10.305820+00:00",
-      "signalHash": "d2f1795a9fcafbc9",
-      "endMs": 1796817600000,
-      "breakoutIndex": 409,
-      "breakoutPrice": 0.04928,
-      "reconfirmAt": null
-    },
     {
       "symbol": "SPCXUSDT",
       "patternType": "ascending_channel",
@@ -526,36 +496,51 @@
       "breakoutIndex": 127,
       "breakoutPrice": 33.99,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "NEARUSDT",
+      "patternType": "double_top",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 72,
+      "detectedAt": "2026-12-18T13:14:35.570368+00:00",
+      "pushedAt": "2026-12-18T13:14:35.570368+00:00",
+      "cooldownUntil": "2026-12-18T15:14:35.570368+00:00",
+      "signalHash": "ec40ac5c3eec1575",
+      "endMs": 1796720400000,
+      "breakoutIndex": 209,
+      "breakoutPrice": 2.688,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 725,
+    "scanned_pairs": 715,
     "failed_pairs": 1,
-    "candidates": 189,
-    "confirmed": 22,
-    "after_scoring": 9,
-    "after_dedup": 0,
-    "pushed": 0,
+    "candidates": 190,
+    "confirmed": 20,
+    "after_scoring": 10,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 0,
-    "duration_seconds": 401.0,
+    "duration_seconds": 402.9,
     "source_stats": {
-      "okx": 725
+      "okx": 715
     },
     "health_stats": {
-      "healthy": 699,
-      "sensitive": 26
+      "healthy": 688,
+      "sensitive": 27
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 1,
       "volume": 0,
-      "geometry": 5,
+      "geometry": 3,
       "trend": 3,
-      "stale": 19,
+      "stale": 17,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
-      "demote_counter1d": 1
+      "demote_counter1d": 0
     }
   },
   "observedSignals": [
