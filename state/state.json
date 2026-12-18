@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-18T07:23:00.475448+00:00",
+  "lastScanAt": "2026-12-18T07:59:26.164902+00:00",
   "pushedSignals": [
     {
       "symbol": "NEARUSDT",
@@ -531,28 +531,28 @@
   "scanStats": {
     "scanned_pairs": 725,
     "failed_pairs": 1,
-    "candidates": 193,
-    "confirmed": 21,
+    "candidates": 189,
+    "confirmed": 22,
     "after_scoring": 9,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 491.9,
+    "duration_seconds": 401.0,
     "source_stats": {
       "okx": 725
     },
     "health_stats": {
-      "healthy": 697,
-      "sensitive": 28
+      "healthy": 699,
+      "sensitive": 26
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 1,
       "volume": 0,
-      "geometry": 4,
+      "geometry": 5,
       "trend": 3,
-      "stale": 18,
+      "stale": 19,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
       "demote_counter1d": 1
