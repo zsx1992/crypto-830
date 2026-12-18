@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-18T13:14:35.570584+00:00",
+  "lastScanAt": "2026-12-18T14:35:03.739501+00:00",
   "pushedSignals": [
     {
       "symbol": "SPCXUSDT",
@@ -514,21 +514,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 715,
+    "scanned_pairs": 703,
     "failed_pairs": 1,
-    "candidates": 190,
+    "candidates": 187,
     "confirmed": 20,
     "after_scoring": 10,
-    "after_dedup": 1,
-    "pushed": 1,
+    "after_dedup": 0,
+    "pushed": 0,
     "observed": 0,
-    "duration_seconds": 402.9,
+    "duration_seconds": 544.2,
     "source_stats": {
-      "okx": 715
+      "okx": 703
     },
     "health_stats": {
-      "healthy": 688,
-      "sensitive": 27
+      "healthy": 677,
+      "sensitive": 26
     },
     "kill_breakdown": {
       "freshness": 0,
