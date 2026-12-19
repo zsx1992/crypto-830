@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-19T02:50:22.301802+00:00",
+  "lastScanAt": "2026-12-19T04:33:52.308388+00:00",
   "pushedSignals": [
     {
       "symbol": "AAVEUSDT",
@@ -526,24 +526,39 @@
       "breakoutIndex": 477,
       "breakoutPrice": 0.007674,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "MRNAUSDT",
+      "patternType": "descending_channel",
+      "interval": "1h",
+      "direction": "LONG",
+      "strength": 75,
+      "detectedAt": "2026-12-19T04:33:52.308189+00:00",
+      "pushedAt": "2026-12-19T04:33:52.308189+00:00",
+      "cooldownUntil": "2026-12-19T06:33:52.308189+00:00",
+      "signalHash": "efeaa959e9a0d5e0",
+      "endMs": 1797429600000,
+      "breakoutIndex": 358,
+      "breakoutPrice": 287.14,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 703,
-    "failed_pairs": 7,
-    "candidates": 184,
-    "confirmed": 27,
-    "after_scoring": 13,
-    "after_dedup": 0,
-    "pushed": 0,
+    "scanned_pairs": 708,
+    "failed_pairs": 6,
+    "candidates": 191,
+    "confirmed": 28,
+    "after_scoring": 14,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 0,
-    "duration_seconds": 505.0,
+    "duration_seconds": 404.0,
     "source_stats": {
-      "okx": 703
+      "okx": 708
     },
     "health_stats": {
-      "healthy": 684,
-      "sensitive": 19
+      "healthy": 688,
+      "sensitive": 20
     },
     "kill_breakdown": {
       "freshness": 0,
