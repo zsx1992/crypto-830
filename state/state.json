@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-19T14:31:15.376530+00:00",
+  "lastScanAt": "2026-12-19T14:46:52.749110+00:00",
   "pushedSignals": [
     {
       "symbol": "XAUUSDT",
@@ -514,21 +514,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 679,
+    "scanned_pairs": 657,
     "failed_pairs": 5,
-    "candidates": 204,
-    "confirmed": 29,
-    "after_scoring": 11,
-    "after_dedup": 1,
-    "pushed": 1,
-    "observed": 1,
-    "duration_seconds": 331.8,
+    "candidates": 199,
+    "confirmed": 26,
+    "after_scoring": 9,
+    "after_dedup": 0,
+    "pushed": 0,
+    "observed": 0,
+    "duration_seconds": 318.9,
     "source_stats": {
-      "okx": 679
+      "okx": 657
     },
     "health_stats": {
-      "healthy": 658,
-      "sensitive": 21
+      "healthy": 637,
+      "sensitive": 20
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -537,10 +537,10 @@
       "volume": 0,
       "geometry": 7,
       "trend": 3,
-      "stale": 21,
+      "stale": 19,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
-      "demote_counter1d": 4
+      "demote_counter1d": 3
     }
   },
   "observedSignals": [
