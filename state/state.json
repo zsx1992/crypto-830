@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-19T08:48:21.504322+00:00",
+  "lastScanAt": "2026-12-19T10:37:52.278059+00:00",
   "pushedSignals": [
     {
       "symbol": "CRCLUSDT",
@@ -529,30 +529,30 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 712,
+    "scanned_pairs": 692,
     "failed_pairs": 6,
-    "candidates": 201,
-    "confirmed": 31,
-    "after_scoring": 13,
+    "candidates": 199,
+    "confirmed": 27,
+    "after_scoring": 12,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 521.7,
+    "duration_seconds": 442.5,
     "source_stats": {
-      "okx": 712
+      "okx": 692
     },
     "health_stats": {
-      "healthy": 693,
-      "sensitive": 19
+      "healthy": 672,
+      "sensitive": 20
     },
     "kill_breakdown": {
       "freshness": 0,
-      "strength": 1,
+      "strength": 0,
       "rr": 1,
       "volume": 0,
       "geometry": 7,
-      "trend": 4,
-      "stale": 23,
+      "trend": 2,
+      "stale": 20,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
       "demote_counter1d": 2
