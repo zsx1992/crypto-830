@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-19T08:22:51.478827+00:00",
+  "lastScanAt": "2026-12-19T08:48:21.504322+00:00",
   "pushedSignals": [
     {
       "symbol": "CRCLUSDT",
@@ -531,13 +531,13 @@
   "scanStats": {
     "scanned_pairs": 712,
     "failed_pairs": 6,
-    "candidates": 200,
-    "confirmed": 30,
+    "candidates": 201,
+    "confirmed": 31,
     "after_scoring": 13,
-    "after_dedup": 1,
-    "pushed": 1,
-    "observed": 1,
-    "duration_seconds": 493.9,
+    "after_dedup": 0,
+    "pushed": 0,
+    "observed": 0,
+    "duration_seconds": 521.7,
     "source_stats": {
       "okx": 712
     },
@@ -551,8 +551,8 @@
       "rr": 1,
       "volume": 0,
       "geometry": 7,
-      "trend": 3,
-      "stale": 22,
+      "trend": 4,
+      "stale": 23,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
       "demote_counter1d": 2
