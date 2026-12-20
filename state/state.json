@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-20T07:12:18.907923+00:00",
+  "lastScanAt": "2026-12-20T07:48:53.422578+00:00",
   "pushedSignals": [
-    {
-      "symbol": "PIUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "4h",
-      "direction": "LONG",
-      "strength": 65,
-      "detectedAt": "2026-12-13T07:28:55.012400+00:00",
-      "pushedAt": "2026-12-13T07:28:55.012400+00:00",
-      "cooldownUntil": "2026-12-13T15:28:55.012400+00:00",
-      "signalHash": "d36ace8b6a0b0cb2",
-      "endMs": 1796774400000,
-      "breakoutIndex": 288,
-      "breakoutPrice": 0.05085,
-      "reconfirmAt": null
-    },
     {
       "symbol": "ZECUSDT",
       "patternType": "double_top",
@@ -511,24 +496,39 @@
       "breakoutIndex": 392,
       "breakoutPrice": 0.010844,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "PIUSDT",
+      "patternType": "head_shoulders_bottom",
+      "interval": "4h",
+      "direction": "LONG",
+      "strength": 61,
+      "detectedAt": "2026-12-20T07:48:49.502473+00:00",
+      "pushedAt": "2026-12-20T07:48:49.502473+00:00",
+      "cooldownUntil": "2026-12-20T15:48:49.502473+00:00",
+      "signalHash": "d36ace8b6a0b0cb2",
+      "endMs": 1796774400000,
+      "breakoutIndex": 246,
+      "breakoutPrice": 0.05085,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 467,
+    "scanned_pairs": 469,
     "failed_pairs": 1,
-    "candidates": 137,
-    "confirmed": 17,
+    "candidates": 142,
+    "confirmed": 16,
     "after_scoring": 6,
-    "after_dedup": 0,
-    "pushed": 0,
-    "observed": 0,
-    "duration_seconds": 319.6,
+    "after_dedup": 1,
+    "pushed": 1,
+    "observed": 1,
+    "duration_seconds": 262.4,
     "source_stats": {
-      "okx": 467
+      "okx": 469
     },
     "health_stats": {
-      "healthy": 454,
-      "sensitive": 13
+      "healthy": 455,
+      "sensitive": 14
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -536,46 +536,14 @@
       "rr": 1,
       "volume": 0,
       "geometry": 3,
-      "trend": 3,
-      "stale": 12,
+      "trend": 2,
+      "stale": 11,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
       "demote_counter1d": 1
     }
   },
   "observedSignals": [
-    {
-      "symbol": "BTCUSDT",
-      "patternType": "descending_channel",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 75,
-      "detectedAt": "2026-12-13T07:28:59.703479+00:00",
-      "pushedAt": "2026-12-13T07:28:59.703479+00:00",
-      "cooldownUntil": "2026-12-13T09:28:59.703479+00:00",
-      "signalHash": "9e66a48a4a64db28",
-      "endMs": 1797087600000,
-      "breakoutIndex": 397,
-      "breakoutPrice": 48417.2,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "patternType": "descending_channel",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 75,
-      "detectedAt": "2026-12-13T07:29:04.604027+00:00",
-      "pushedAt": "2026-12-13T07:29:04.604027+00:00",
-      "cooldownUntil": "2026-12-13T09:29:04.604027+00:00",
-      "signalHash": "918a8e1e25a3b18c",
-      "endMs": 1796490000000,
-      "breakoutIndex": 253,
-      "breakoutPrice": 24.66,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
     {
       "symbol": "SNDKUSDT",
       "patternType": "double_top",
@@ -1085,6 +1053,22 @@
       "endMs": 1797732000000,
       "breakoutIndex": 588,
       "breakoutPrice": 0.1554,
+      "reconfirmAt": null,
+      "gate": "demote_hs_top"
+    },
+    {
+      "symbol": "SOXSUSDT",
+      "patternType": "head_shoulders_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 65,
+      "detectedAt": "2026-12-20T07:48:53.422432+00:00",
+      "pushedAt": "2026-12-20T07:48:53.422432+00:00",
+      "cooldownUntil": "2026-12-20T15:48:53.422432+00:00",
+      "signalHash": "239bf10302b363f6",
+      "endMs": 1797379200000,
+      "breakoutIndex": 278,
+      "breakoutPrice": 44.02,
       "reconfirmAt": null,
       "gate": "demote_hs_top"
     }
