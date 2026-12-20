@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-20T18:46:55.949741+00:00",
+  "lastScanAt": "2026-12-20T18:58:46.045770+00:00",
   "pushedSignals": [
     {
       "symbol": "SPCXUSDT",
@@ -484,20 +484,20 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 519,
+    "scanned_pairs": 521,
     "failed_pairs": 1,
-    "candidates": 151,
-    "confirmed": 12,
+    "candidates": 149,
+    "confirmed": 13,
     "after_scoring": 4,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 370.5,
+    "duration_seconds": 367.5,
     "source_stats": {
-      "okx": 519
+      "okx": 521
     },
     "health_stats": {
-      "healthy": 505,
+      "healthy": 507,
       "sensitive": 14
     },
     "kill_breakdown": {
@@ -506,8 +506,8 @@
       "rr": 1,
       "volume": 0,
       "geometry": 3,
-      "trend": 1,
-      "stale": 9,
+      "trend": 2,
+      "stale": 10,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
       "demote_counter1d": 0
