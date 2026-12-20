@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-20T01:23:43.988945+00:00",
+  "lastScanAt": "2026-12-20T01:33:07.196913+00:00",
   "pushedSignals": [
     {
       "symbol": "XAUUSDT",
@@ -529,20 +529,20 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 513,
+    "scanned_pairs": 507,
     "failed_pairs": 3,
-    "candidates": 158,
+    "candidates": 157,
     "confirmed": 21,
     "after_scoring": 6,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 335.8,
+    "duration_seconds": 348.4,
     "source_stats": {
-      "okx": 513
+      "okx": 507
     },
     "health_stats": {
-      "healthy": 497,
+      "healthy": 491,
       "sensitive": 16
     },
     "kill_breakdown": {
