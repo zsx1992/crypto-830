@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-21T09:49:13.442554+00:00",
+  "lastScanAt": "2026-12-21T12:50:51.442905+00:00",
   "pushedSignals": [
     {
       "symbol": "TRUMPUSDT",
@@ -526,33 +526,48 @@
       "breakoutIndex": 298,
       "breakoutPrice": 729.52,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "patternType": "double_bottom",
+      "interval": "4h",
+      "direction": "LONG",
+      "strength": 89,
+      "detectedAt": "2026-12-21T12:50:51.442700+00:00",
+      "pushedAt": "2026-12-21T12:50:51.442700+00:00",
+      "cooldownUntil": "2026-12-21T20:50:51.442700+00:00",
+      "signalHash": "7082441258a5abcd",
+      "endMs": 1797436800000,
+      "breakoutIndex": 298,
+      "breakoutPrice": 0.005841,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 610,
-    "failed_pairs": 2,
-    "candidates": 182,
-    "confirmed": 16,
-    "after_scoring": 8,
-    "after_dedup": 0,
-    "pushed": 0,
+    "scanned_pairs": 627,
+    "failed_pairs": 3,
+    "candidates": 191,
+    "confirmed": 18,
+    "after_scoring": 9,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 0,
-    "duration_seconds": 291.0,
+    "duration_seconds": 412.8,
     "source_stats": {
-      "okx": 610
+      "okx": 627
     },
     "health_stats": {
-      "healthy": 590,
-      "sensitive": 20
+      "healthy": 605,
+      "sensitive": 22
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 1,
       "volume": 0,
-      "geometry": 3,
+      "geometry": 4,
       "trend": 1,
-      "stale": 13,
+      "stale": 14,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
       "demote_counter1d": 0
