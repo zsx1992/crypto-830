@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-21T04:46:34.029134+00:00",
+  "lastScanAt": "2026-12-21T09:33:58.934360+00:00",
   "pushedSignals": [
-    {
-      "symbol": "SPCXUSDT",
-      "patternType": "descending_channel",
-      "interval": "15m",
-      "direction": "LONG",
-      "strength": 65,
-      "detectedAt": "2026-12-14T08:23:50.780642+00:00",
-      "pushedAt": "2026-12-14T08:23:50.780642+00:00",
-      "cooldownUntil": "2026-12-14T08:53:50.780642+00:00",
-      "signalHash": "fa2fb5120b8aac84",
-      "endMs": 1797212700000,
-      "breakoutIndex": 594,
-      "breakoutPrice": 145.25,
-      "reconfirmAt": null
-    },
     {
       "symbol": "TRUMPUSDT",
       "patternType": "double_bottom",
@@ -544,21 +529,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 592,
+    "scanned_pairs": 612,
     "failed_pairs": 2,
-    "candidates": 177,
-    "confirmed": 17,
+    "candidates": 183,
+    "confirmed": 16,
     "after_scoring": 8,
-    "after_dedup": 2,
-    "pushed": 2,
+    "after_dedup": 0,
+    "pushed": 0,
     "observed": 1,
-    "duration_seconds": 339.4,
+    "duration_seconds": 435.7,
     "source_stats": {
-      "okx": 592
+      "okx": 612
     },
     "health_stats": {
-      "healthy": 574,
-      "sensitive": 18
+      "healthy": 592,
+      "sensitive": 20
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -568,28 +553,12 @@
       "geometry": 3,
       "trend": 1,
       "stale": 13,
-      "demote_hs_top": 4,
+      "demote_hs_top": 3,
       "demote_counter1h": 0,
       "demote_counter1d": 0
     }
   },
   "observedSignals": [
-    {
-      "symbol": "TSMUSDT",
-      "patternType": "head_shoulders_top",
-      "interval": "1d",
-      "direction": "SHORT",
-      "strength": 65,
-      "detectedAt": "2026-12-14T08:23:54.590556+00:00",
-      "pushedAt": "2026-12-14T08:23:54.590556+00:00",
-      "cooldownUntil": "2026-12-15T08:23:54.590556+00:00",
-      "signalHash": "c16794e70b003b11",
-      "endMs": 1793203200000,
-      "breakoutIndex": 199,
-      "breakoutPrice": 395.61,
-      "reconfirmAt": null,
-      "gate": "demote_hs_top"
-    },
     {
       "symbol": "PIEVERSEUSDT",
       "patternType": "ascending_channel",
@@ -1149,6 +1118,22 @@
       "breakoutPrice": 0.1923,
       "reconfirmAt": null,
       "gate": "trend"
+    },
+    {
+      "symbol": "TSMUSDT",
+      "patternType": "head_shoulders_top",
+      "interval": "1d",
+      "direction": "SHORT",
+      "strength": 65,
+      "detectedAt": "2026-12-21T09:33:58.934143+00:00",
+      "pushedAt": "2026-12-21T09:33:58.934143+00:00",
+      "cooldownUntil": "2026-12-22T09:33:58.934143+00:00",
+      "signalHash": "c16794e70b003b11",
+      "endMs": 1793203200000,
+      "breakoutIndex": 192,
+      "breakoutPrice": 395.61,
+      "reconfirmAt": null,
+      "gate": "demote_hs_top"
     }
   ]
 }
