@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-21T09:33:58.934360+00:00",
+  "lastScanAt": "2026-12-21T09:49:13.442554+00:00",
   "pushedSignals": [
     {
       "symbol": "TRUMPUSDT",
@@ -529,20 +529,20 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 612,
+    "scanned_pairs": 610,
     "failed_pairs": 2,
-    "candidates": 183,
+    "candidates": 182,
     "confirmed": 16,
     "after_scoring": 8,
     "after_dedup": 0,
     "pushed": 0,
-    "observed": 1,
-    "duration_seconds": 435.7,
+    "observed": 0,
+    "duration_seconds": 291.0,
     "source_stats": {
-      "okx": 612
+      "okx": 610
     },
     "health_stats": {
-      "healthy": 592,
+      "healthy": 590,
       "sensitive": 20
     },
     "kill_breakdown": {
