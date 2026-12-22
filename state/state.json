@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-22T11:16:42.125964+00:00",
+  "lastScanAt": "2026-12-22T17:09:43.654540+00:00",
   "pushedSignals": [
-    {
-      "symbol": "SNDKUSDT",
-      "patternType": "double_top",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 78,
-      "detectedAt": "2026-12-15T11:22:09.514958+00:00",
-      "pushedAt": "2026-12-15T11:22:09.514958+00:00",
-      "cooldownUntil": "2026-12-15T13:22:09.514958+00:00",
-      "signalHash": "8cf4a6688e608116",
-      "endMs": 1796580000000,
-      "breakoutIndex": 210,
-      "breakoutPrice": 90.99,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "SAPIENUSDT",
-      "patternType": "double_bottom",
-      "interval": "15m",
-      "direction": "LONG",
-      "strength": 62,
-      "detectedAt": "2026-12-15T11:22:13.883341+00:00",
-      "pushedAt": "2026-12-15T11:22:13.883341+00:00",
-      "cooldownUntil": "2026-12-15T11:52:13.883341+00:00",
-      "signalHash": "3688eadef3b67d3f",
-      "endMs": 1796983200000,
-      "breakoutIndex": 462,
-      "breakoutPrice": 0.03744,
-      "reconfirmAt": null
-    },
     {
       "symbol": "AAOIUSDT",
       "patternType": "double_top",
@@ -526,24 +496,39 @@
       "breakoutIndex": 211,
       "breakoutPrice": 0.000696,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "ICPUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 86,
+      "detectedAt": "2026-12-22T17:09:34.243893+00:00",
+      "pushedAt": "2026-12-22T17:09:34.243893+00:00",
+      "cooldownUntil": "2026-12-23T01:09:34.243893+00:00",
+      "signalHash": "c21f61c7a0d27f93",
+      "endMs": 1794571200000,
+      "breakoutIndex": 72,
+      "breakoutPrice": 2.168,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 676,
-    "failed_pairs": 4,
-    "candidates": 195,
-    "confirmed": 25,
-    "after_scoring": 10,
-    "after_dedup": 0,
-    "pushed": 0,
-    "observed": 0,
-    "duration_seconds": 522.0,
+    "scanned_pairs": 651,
+    "failed_pairs": 3,
+    "candidates": 182,
+    "confirmed": 27,
+    "after_scoring": 9,
+    "after_dedup": 1,
+    "pushed": 1,
+    "observed": 2,
+    "duration_seconds": 495.2,
     "source_stats": {
-      "okx": 676
+      "okx": 651
     },
     "health_stats": {
-      "healthy": 653,
-      "sensitive": 23
+      "healthy": 624,
+      "sensitive": 27
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -551,10 +536,10 @@
       "rr": 2,
       "volume": 0,
       "geometry": 4,
-      "trend": 4,
-      "stale": 19,
-      "demote_hs_top": 5,
-      "demote_counter1h": 0,
+      "trend": 7,
+      "stale": 21,
+      "demote_hs_top": 4,
+      "demote_counter1h": 1,
       "demote_counter1d": 0
     }
   },
@@ -1182,6 +1167,38 @@
       "breakoutPrice": 2.168,
       "reconfirmAt": null,
       "gate": "trend"
+    },
+    {
+      "symbol": "AAPLUSDT",
+      "patternType": "ascending_channel",
+      "interval": "15m",
+      "direction": "LONG",
+      "strength": 78,
+      "detectedAt": "2026-12-22T17:09:39.529929+00:00",
+      "pushedAt": "2026-12-22T17:09:39.529929+00:00",
+      "cooldownUntil": "2026-12-22T17:39:39.529929+00:00",
+      "signalHash": "bd1573f48ffcc252",
+      "endMs": 1797604200000,
+      "breakoutIndex": 208,
+      "breakoutPrice": 335.01,
+      "reconfirmAt": null,
+      "gate": "demote_counter1h"
+    },
+    {
+      "symbol": "API3USDT",
+      "patternType": "head_shoulders_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 77,
+      "detectedAt": "2026-12-22T17:09:43.654383+00:00",
+      "pushedAt": "2026-12-22T17:09:43.654383+00:00",
+      "cooldownUntil": "2026-12-23T01:09:43.654383+00:00",
+      "signalHash": "9a8b6524940a5876",
+      "endMs": 1796083200000,
+      "breakoutIndex": 182,
+      "breakoutPrice": 0.1678,
+      "reconfirmAt": null,
+      "gate": "demote_hs_top"
     }
   ]
 }
