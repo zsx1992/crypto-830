@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-22T17:09:43.654540+00:00",
+  "lastScanAt": "2026-12-22T17:23:33.295287+00:00",
   "pushedSignals": [
     {
       "symbol": "AAOIUSDT",
@@ -519,10 +519,10 @@
     "candidates": 182,
     "confirmed": 27,
     "after_scoring": 9,
-    "after_dedup": 1,
-    "pushed": 1,
-    "observed": 2,
-    "duration_seconds": 495.2,
+    "after_dedup": 0,
+    "pushed": 0,
+    "observed": 0,
+    "duration_seconds": 462.0,
     "source_stats": {
       "okx": 651
     },
