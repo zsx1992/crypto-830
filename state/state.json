@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-22T22:23:47.996276+00:00",
+  "lastScanAt": "2026-12-22T22:37:27.201787+00:00",
   "pushedSignals": [
     {
       "symbol": "AAOIUSDT",
@@ -514,21 +514,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 700,
+    "scanned_pairs": 708,
     "failed_pairs": 4,
-    "candidates": 189,
+    "candidates": 192,
     "confirmed": 28,
     "after_scoring": 7,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 519.4,
+    "duration_seconds": 514.4,
     "source_stats": {
-      "okx": 700
+      "okx": 708
     },
     "health_stats": {
-      "healthy": 674,
-      "sensitive": 26
+      "healthy": 681,
+      "sensitive": 27
     },
     "kill_breakdown": {
       "freshness": 0,
