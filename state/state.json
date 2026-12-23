@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-22T23:50:03.641347+00:00",
+  "lastScanAt": "2026-12-23T02:48:11.386414+00:00",
   "pushedSignals": [
-    {
-      "symbol": "AAOIUSDT",
-      "patternType": "double_top",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 82,
-      "detectedAt": "2026-12-16T01:42:10.486542+00:00",
-      "pushedAt": "2026-12-16T01:42:10.486542+00:00",
-      "cooldownUntil": "2026-12-16T03:42:10.486542+00:00",
-      "signalHash": "8d736456aca79bca",
-      "endMs": 1796313600000,
-      "breakoutIndex": 124,
-      "breakoutPrice": 38.9,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "TAOUSDT",
-      "patternType": "double_top",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 75,
-      "detectedAt": "2026-12-16T01:42:14.556695+00:00",
-      "pushedAt": "2026-12-16T01:42:14.556695+00:00",
-      "cooldownUntil": "2026-12-16T03:42:14.556695+00:00",
-      "signalHash": "1dc3da1e052325e4",
-      "endMs": 1796122800000,
-      "breakoutIndex": 91,
-      "breakoutPrice": 173.4,
-      "reconfirmAt": null
-    },
     {
       "symbol": "PANWUSDT",
       "patternType": "double_bottom",
@@ -514,21 +484,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 708,
-    "failed_pairs": 4,
-    "candidates": 196,
-    "confirmed": 27,
-    "after_scoring": 7,
+    "scanned_pairs": 699,
+    "failed_pairs": 3,
+    "candidates": 189,
+    "confirmed": 26,
+    "after_scoring": 6,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 400.4,
+    "duration_seconds": 486.7,
     "source_stats": {
-      "okx": 708
+      "okx": 699
     },
     "health_stats": {
-      "healthy": 681,
-      "sensitive": 27
+      "healthy": 676,
+      "sensitive": 23
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -544,22 +514,6 @@
     }
   },
   "observedSignals": [
-    {
-      "symbol": "PANWUSDT",
-      "patternType": "double_bottom",
-      "interval": "4h",
-      "direction": "LONG",
-      "strength": 74,
-      "detectedAt": "2026-12-16T01:42:18.370553+00:00",
-      "pushedAt": "2026-12-16T01:42:18.370553+00:00",
-      "cooldownUntil": "2026-12-16T09:42:18.370553+00:00",
-      "signalHash": "4487da9ae5276139",
-      "endMs": 1794931200000,
-      "breakoutIndex": 136,
-      "breakoutPrice": 367.42,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
     {
       "symbol": "TRUMPUSDT",
       "patternType": "double_bottom",
