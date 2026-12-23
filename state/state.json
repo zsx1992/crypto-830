@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-23T18:08:56.275150+00:00",
+  "lastScanAt": "2026-12-23T18:19:41.336344+00:00",
   "pushedSignals": [
     {
       "symbol": "MUUUSDT",
@@ -476,14 +476,14 @@
     "after_scoring": 8,
     "after_dedup": 0,
     "pushed": 0,
-    "observed": 2,
-    "duration_seconds": 446.0,
+    "observed": 0,
+    "duration_seconds": 312.4,
     "source_stats": {
       "okx": 653
     },
     "health_stats": {
-      "healthy": 627,
-      "sensitive": 26
+      "healthy": 628,
+      "sensitive": 25
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -499,22 +499,6 @@
     }
   },
   "observedSignals": [
-    {
-      "symbol": "RKLBUSDT",
-      "patternType": "double_top",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 64,
-      "detectedAt": "2026-12-16T18:18:34.598993+00:00",
-      "pushedAt": "2026-12-16T18:18:34.598993+00:00",
-      "cooldownUntil": "2026-12-17T02:18:34.598993+00:00",
-      "signalHash": "435b23efdf2f83b3",
-      "endMs": 1796904000000,
-      "breakoutIndex": 298,
-      "breakoutPrice": 51.65,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
     {
       "symbol": "XPLUSDT",
       "patternType": "ascending_channel",
