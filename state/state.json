@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-24T03:51:17.572964+00:00",
+  "lastScanAt": "2026-12-24T05:33:07.243948+00:00",
   "pushedSignals": [
     {
       "symbol": "TRXUSDT",
@@ -439,20 +439,20 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 619,
+    "scanned_pairs": 617,
     "failed_pairs": 3,
     "candidates": 188,
-    "confirmed": 15,
+    "confirmed": 16,
     "after_scoring": 5,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 480.7,
+    "duration_seconds": 426.2,
     "source_stats": {
-      "okx": 619
+      "okx": 617
     },
     "health_stats": {
-      "healthy": 596,
+      "healthy": 594,
       "sensitive": 23
     },
     "kill_breakdown": {
@@ -462,29 +462,13 @@
       "volume": 0,
       "geometry": 3,
       "trend": 2,
-      "stale": 12,
-      "demote_hs_top": 3,
+      "stale": 13,
+      "demote_hs_top": 4,
       "demote_counter1h": 0,
       "demote_counter1d": 0
     }
   },
   "observedSignals": [
-    {
-      "symbol": "PENGUUSDT",
-      "patternType": "double_top",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 77,
-      "detectedAt": "2026-12-17T05:12:25.872653+00:00",
-      "pushedAt": "2026-12-17T05:12:25.872653+00:00",
-      "cooldownUntil": "2026-12-17T07:12:25.872653+00:00",
-      "signalHash": "e924774a04c4d135",
-      "endMs": 1796220000000,
-      "breakoutIndex": 63,
-      "breakoutPrice": 0.004249,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
     {
       "symbol": "AAOIUSDT",
       "patternType": "double_top",
