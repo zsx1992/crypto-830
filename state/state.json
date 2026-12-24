@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-24T11:52:38.203948+00:00",
+  "lastScanAt": "2026-12-24T13:36:22.751430+00:00",
   "pushedSignals": [
     {
       "symbol": "ZKUSDT",
@@ -454,21 +454,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 597,
+    "scanned_pairs": 593,
     "failed_pairs": 3,
-    "candidates": 177,
+    "candidates": 183,
     "confirmed": 15,
-    "after_scoring": 5,
+    "after_scoring": 4,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 310.8,
+    "duration_seconds": 427.2,
     "source_stats": {
-      "okx": 597
+      "okx": 593
     },
     "health_stats": {
-      "healthy": 575,
-      "sensitive": 22
+      "healthy": 570,
+      "sensitive": 23
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -476,9 +476,9 @@
       "rr": 2,
       "volume": 0,
       "geometry": 3,
-      "trend": 2,
-      "stale": 11,
-      "demote_hs_top": 2,
+      "trend": 1,
+      "stale": 12,
+      "demote_hs_top": 4,
       "demote_counter1h": 1,
       "demote_counter1d": 0
     }
