@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-25T03:30:39.623079+00:00",
+  "lastScanAt": "2026-12-25T05:12:25.954208+00:00",
   "pushedSignals": [
     {
       "symbol": "NEARUSDT",
@@ -466,23 +466,38 @@
       "breakoutIndex": 222,
       "breakoutPrice": 3.233e-06,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "SOXLUSDT",
+      "patternType": "double_top",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 72,
+      "detectedAt": "2026-12-25T05:12:25.953939+00:00",
+      "pushedAt": "2026-12-25T05:12:25.953939+00:00",
+      "cooldownUntil": "2026-12-25T05:42:25.953939+00:00",
+      "signalHash": "761ccbc333bffbfc",
+      "endMs": 1798123500000,
+      "breakoutIndex": 555,
+      "breakoutPrice": 38.61,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 620,
+    "scanned_pairs": 608,
     "failed_pairs": 4,
-    "candidates": 211,
+    "candidates": 207,
     "confirmed": 22,
     "after_scoring": 7,
-    "after_dedup": 0,
-    "pushed": 0,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 0,
-    "duration_seconds": 410.4,
+    "duration_seconds": 347.7,
     "source_stats": {
-      "okx": 620
+      "okx": 608
     },
     "health_stats": {
-      "healthy": 598,
+      "healthy": 586,
       "sensitive": 22
     },
     "kill_breakdown": {
