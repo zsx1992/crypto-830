@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-25T18:02:48.339896+00:00",
+  "lastScanAt": "2026-12-25T19:43:44.922455+00:00",
   "pushedSignals": [
-    {
-      "symbol": "MINIMAXUSDT",
-      "patternType": "descending_channel",
-      "interval": "15m",
-      "direction": "SHORT",
-      "strength": 79,
-      "detectedAt": "2026-12-18T19:26:33.856010+00:00",
-      "pushedAt": "2026-12-18T19:26:33.856010+00:00",
-      "cooldownUntil": "2026-12-18T19:56:33.856010+00:00",
-      "signalHash": "0807cc0095124142",
-      "endMs": 1797210000000,
-      "breakoutIndex": 143,
-      "breakoutPrice": 30.17,
-      "reconfirmAt": null
-    },
     {
       "symbol": "UNITREEUSDT",
       "patternType": "double_top",
@@ -499,21 +484,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 548,
+    "scanned_pairs": 526,
     "failed_pairs": 2,
-    "candidates": 188,
+    "candidates": 186,
     "confirmed": 15,
     "after_scoring": 7,
     "after_dedup": 0,
     "pushed": 0,
-    "observed": 1,
-    "duration_seconds": 359.1,
+    "observed": 0,
+    "duration_seconds": 345.1,
     "source_stats": {
-      "okx": 548
+      "okx": 526
     },
     "health_stats": {
-      "healthy": 527,
-      "sensitive": 21
+      "healthy": 504,
+      "sensitive": 22
     },
     "kill_breakdown": {
       "freshness": 0,
