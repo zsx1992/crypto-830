@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-25T06:45:13.476907+00:00",
+  "lastScanAt": "2026-12-25T11:16:07.220658+00:00",
   "pushedSignals": [
     {
       "symbol": "NEARUSDT",
@@ -481,23 +481,38 @@
       "breakoutIndex": 555,
       "breakoutPrice": 38.61,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "NMRUSDT",
+      "patternType": "descending_channel",
+      "interval": "4h",
+      "direction": "LONG",
+      "strength": 80,
+      "detectedAt": "2026-12-25T11:16:07.220419+00:00",
+      "pushedAt": "2026-12-25T11:16:07.220419+00:00",
+      "cooldownUntil": "2026-12-25T19:16:07.220419+00:00",
+      "signalHash": "1f8628ea7c044064",
+      "endMs": 1796328000000,
+      "breakoutIndex": 196,
+      "breakoutPrice": 7.593,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 606,
+    "scanned_pairs": 630,
     "failed_pairs": 4,
-    "candidates": 204,
+    "candidates": 206,
     "confirmed": 20,
-    "after_scoring": 7,
-    "after_dedup": 0,
-    "pushed": 0,
+    "after_scoring": 8,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 0,
-    "duration_seconds": 393.4,
+    "duration_seconds": 499.0,
     "source_stats": {
-      "okx": 606
+      "okx": 630
     },
     "health_stats": {
-      "healthy": 583,
+      "healthy": 607,
       "sensitive": 23
     },
     "kill_breakdown": {
@@ -509,7 +524,7 @@
       "trend": 1,
       "stale": 17,
       "demote_hs_top": 5,
-      "demote_counter1h": 1,
+      "demote_counter1h": 0,
       "demote_counter1d": 1
     }
   },
