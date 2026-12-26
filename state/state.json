@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-26T15:53:33.841044+00:00",
+  "lastScanAt": "2026-12-26T16:44:15.648035+00:00",
   "pushedSignals": [
     {
       "symbol": "WOOUSDT",
@@ -424,21 +424,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 450,
+    "scanned_pairs": 442,
     "failed_pairs": 2,
-    "candidates": 151,
-    "confirmed": 14,
-    "after_scoring": 6,
-    "after_dedup": 1,
-    "pushed": 1,
+    "candidates": 155,
+    "confirmed": 12,
+    "after_scoring": 5,
+    "after_dedup": 0,
+    "pushed": 0,
     "observed": 0,
-    "duration_seconds": 309.0,
+    "duration_seconds": 243.2,
     "source_stats": {
-      "okx": 450
+      "okx": 442
     },
     "health_stats": {
-      "healthy": 428,
-      "sensitive": 22
+      "healthy": 419,
+      "sensitive": 23
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -447,8 +447,8 @@
       "volume": 0,
       "geometry": 3,
       "trend": 0,
-      "stale": 11,
-      "demote_hs_top": 2,
+      "stale": 10,
+      "demote_hs_top": 1,
       "demote_counter1h": 0,
       "demote_counter1d": 1
     }
