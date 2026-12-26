@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-26T08:57:54.614746+00:00",
+  "lastScanAt": "2026-12-26T10:44:19.920798+00:00",
   "pushedSignals": [
     {
       "symbol": "MRVLUSDT",
@@ -424,21 +424,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 485,
+    "scanned_pairs": 493,
     "failed_pairs": 1,
-    "candidates": 160,
-    "confirmed": 13,
+    "candidates": 164,
+    "confirmed": 14,
     "after_scoring": 4,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 1,
-    "duration_seconds": 351.1,
+    "duration_seconds": 360.2,
     "source_stats": {
-      "okx": 485
+      "okx": 493
     },
     "health_stats": {
-      "healthy": 460,
-      "sensitive": 25
+      "healthy": 467,
+      "sensitive": 26
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -449,8 +449,8 @@
       "trend": 1,
       "stale": 12,
       "demote_hs_top": 2,
-      "demote_counter1h": 0,
-      "demote_counter1d": 1
+      "demote_counter1h": 2,
+      "demote_counter1d": 0
     }
   },
   "observedSignals": [
@@ -949,6 +949,22 @@
       "breakoutPrice": 0.1259,
       "reconfirmAt": null,
       "gate": "trend"
+    },
+    {
+      "symbol": "SOXLUSDT",
+      "patternType": "double_top",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 76,
+      "detectedAt": "2026-12-26T10:44:19.920602+00:00",
+      "pushedAt": "2026-12-26T10:44:19.920602+00:00",
+      "cooldownUntil": "2026-12-26T11:14:19.920602+00:00",
+      "signalHash": "761ccbc333bffbfc",
+      "endMs": 1798123500000,
+      "breakoutIndex": 437,
+      "breakoutPrice": 38.61,
+      "reconfirmAt": null,
+      "gate": "demote_counter1h"
     }
   ]
 }
