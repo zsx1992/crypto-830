@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-26T10:44:19.920798+00:00",
+  "lastScanAt": "2026-12-26T11:40:58.516295+00:00",
   "pushedSignals": [
     {
       "symbol": "MRVLUSDT",
@@ -424,20 +424,20 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 493,
+    "scanned_pairs": 501,
     "failed_pairs": 1,
-    "candidates": 164,
-    "confirmed": 14,
-    "after_scoring": 4,
+    "candidates": 167,
+    "confirmed": 15,
+    "after_scoring": 5,
     "after_dedup": 0,
     "pushed": 0,
-    "observed": 1,
-    "duration_seconds": 360.2,
+    "observed": 0,
+    "duration_seconds": 329.4,
     "source_stats": {
-      "okx": 493
+      "okx": 501
     },
     "health_stats": {
-      "healthy": 467,
+      "healthy": 475,
       "sensitive": 26
     },
     "kill_breakdown": {
@@ -447,7 +447,7 @@
       "volume": 0,
       "geometry": 3,
       "trend": 1,
-      "stale": 12,
+      "stale": 13,
       "demote_hs_top": 2,
       "demote_counter1h": 2,
       "demote_counter1d": 0
