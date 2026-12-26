@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-26T01:32:54.760567+00:00",
+  "lastScanAt": "2026-12-26T03:28:00.103866+00:00",
   "pushedSignals": [
     {
       "symbol": "MRNAUSDT",
@@ -454,20 +454,20 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 518,
+    "scanned_pairs": 516,
     "failed_pairs": 2,
-    "candidates": 181,
-    "confirmed": 18,
+    "candidates": 170,
+    "confirmed": 16,
     "after_scoring": 6,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 357.4,
+    "duration_seconds": 248.3,
     "source_stats": {
-      "okx": 518
+      "okx": 516
     },
     "health_stats": {
-      "healthy": 492,
+      "healthy": 490,
       "sensitive": 26
     },
     "kill_breakdown": {
@@ -477,10 +477,10 @@
       "volume": 0,
       "geometry": 3,
       "trend": 0,
-      "stale": 16,
+      "stale": 14,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
-      "demote_counter1d": 3
+      "demote_counter1d": 2
     }
   },
   "observedSignals": [
