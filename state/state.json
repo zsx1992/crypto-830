@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-27T19:16:06.893497+00:00",
+  "lastScanAt": "2026-12-27T20:34:11.936277+00:00",
   "pushedSignals": [
     {
       "symbol": "SOXLUSDT",
@@ -454,33 +454,33 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 506,
+    "scanned_pairs": 520,
     "failed_pairs": 2,
-    "candidates": 171,
-    "confirmed": 17,
+    "candidates": 180,
+    "confirmed": 19,
     "after_scoring": 7,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 323.4,
+    "duration_seconds": 384.4,
     "source_stats": {
-      "okx": 506
+      "okx": 520
     },
     "health_stats": {
-      "healthy": 476,
-      "sensitive": 30
+      "healthy": 488,
+      "sensitive": 32
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 2,
       "volume": 0,
-      "geometry": 5,
-      "trend": 2,
-      "stale": 14,
+      "geometry": 4,
+      "trend": 3,
+      "stale": 16,
       "demote_hs_top": 1,
-      "demote_counter1h": 0,
-      "demote_counter1d": 0
+      "demote_counter1h": 1,
+      "demote_counter1d": 1
     }
   },
   "observedSignals": [
