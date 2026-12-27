@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-27T16:01:09.019799+00:00",
+  "lastScanAt": "2026-12-27T19:05:18.603708+00:00",
   "pushedSignals": [
     {
       "symbol": "SOXLUSDT",
@@ -421,33 +421,63 @@
       "breakoutIndex": 395,
       "breakoutPrice": 3.7505e-06,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "patternType": "double_bottom",
+      "interval": "1h",
+      "direction": "LONG",
+      "strength": 77,
+      "detectedAt": "2026-12-27T19:05:14.189568+00:00",
+      "pushedAt": "2026-12-27T19:05:14.189568+00:00",
+      "cooldownUntil": "2026-12-27T21:05:14.189568+00:00",
+      "signalHash": "eb7e446bd14ec613",
+      "endMs": 1798290000000,
+      "breakoutIndex": 397,
+      "breakoutPrice": 1.369,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "UBUSDT",
+      "patternType": "descending_channel",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 87,
+      "detectedAt": "2026-12-27T19:05:18.603452+00:00",
+      "pushedAt": "2026-12-27T19:05:18.603452+00:00",
+      "cooldownUntil": "2026-12-28T03:05:18.603452+00:00",
+      "signalHash": "a9cdce01a58fd3d8",
+      "endMs": 1796932800000,
+      "breakoutIndex": 206,
+      "breakoutPrice": 0.07172,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 510,
+    "scanned_pairs": 516,
     "failed_pairs": 2,
-    "candidates": 182,
-    "confirmed": 16,
-    "after_scoring": 6,
-    "after_dedup": 0,
-    "pushed": 0,
+    "candidates": 173,
+    "confirmed": 17,
+    "after_scoring": 7,
+    "after_dedup": 2,
+    "pushed": 2,
     "observed": 0,
-    "duration_seconds": 276.6,
+    "duration_seconds": 353.5,
     "source_stats": {
-      "okx": 510
+      "okx": 516
     },
     "health_stats": {
-      "healthy": 480,
-      "sensitive": 30
+      "healthy": 485,
+      "sensitive": 31
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 2,
       "volume": 0,
-      "geometry": 4,
-      "trend": 3,
-      "stale": 13,
+      "geometry": 5,
+      "trend": 2,
+      "stale": 14,
       "demote_hs_top": 1,
       "demote_counter1h": 0,
       "demote_counter1d": 0
