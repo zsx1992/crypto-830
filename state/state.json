@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-28T18:50:32.450411+00:00",
+  "lastScanAt": "2026-12-28T22:56:10.718424+00:00",
   "pushedSignals": [
-    {
-      "symbol": "ARXUSDT",
-      "patternType": "head_shoulders_bottom",
-      "interval": "4h",
-      "direction": "LONG",
-      "strength": 71,
-      "detectedAt": "2026-12-21T19:37:27.586252+00:00",
-      "pushedAt": "2026-12-21T19:37:27.586252+00:00",
-      "cooldownUntil": "2026-12-22T03:37:27.586252+00:00",
-      "signalHash": "f9a8d9d29db4bac8",
-      "endMs": 1797436800000,
-      "breakoutIndex": 298,
-      "breakoutPrice": 0.2355,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "BCHUSDT",
-      "patternType": "rising_wedge",
-      "interval": "1d",
-      "direction": "SHORT",
-      "strength": 59,
-      "detectedAt": "2026-12-21T19:37:31.673738+00:00",
-      "pushedAt": "2026-12-21T19:37:31.673738+00:00",
-      "cooldownUntil": "2026-12-22T19:37:31.673738+00:00",
-      "signalHash": "0f1681a7045778d8",
-      "endMs": 1793808000000,
-      "breakoutIndex": 193,
-      "breakoutPrice": 268.57,
-      "reconfirmAt": null
-    },
     {
       "symbol": "MRNAUSDT",
       "patternType": "double_bottom",
@@ -436,24 +406,39 @@
       "breakoutIndex": 296,
       "breakoutPrice": 0.05299,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "BCHUSDT",
+      "patternType": "rising_wedge",
+      "interval": "1d",
+      "direction": "SHORT",
+      "strength": 60,
+      "detectedAt": "2026-12-28T22:56:10.718120+00:00",
+      "pushedAt": "2026-12-28T22:56:10.718120+00:00",
+      "cooldownUntil": "2026-12-29T22:56:10.718120+00:00",
+      "signalHash": "0f1681a7045778d8",
+      "endMs": 1793808000000,
+      "breakoutIndex": 186,
+      "breakoutPrice": 268.57,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 732,
+    "scanned_pairs": 756,
     "failed_pairs": 4,
-    "candidates": 232,
-    "confirmed": 27,
+    "candidates": 243,
+    "confirmed": 28,
     "after_scoring": 10,
     "after_dedup": 1,
     "pushed": 1,
-    "observed": 2,
-    "duration_seconds": 365.9,
+    "observed": 0,
+    "duration_seconds": 412.8,
     "source_stats": {
-      "okx": 732
+      "okx": 756
     },
     "health_stats": {
-      "healthy": 692,
-      "sensitive": 40
+      "healthy": 715,
+      "sensitive": 41
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -461,30 +446,14 @@
       "rr": 2,
       "volume": 0,
       "geometry": 4,
-      "trend": 3,
-      "stale": 21,
-      "demote_hs_top": 8,
+      "trend": 5,
+      "stale": 22,
+      "demote_hs_top": 7,
       "demote_counter1h": 0,
       "demote_counter1d": 0
     }
   },
   "observedSignals": [
-    {
-      "symbol": "MRNAUSDT",
-      "patternType": "descending_channel",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 78,
-      "detectedAt": "2026-12-21T19:37:36.782808+00:00",
-      "pushedAt": "2026-12-21T19:37:36.782808+00:00",
-      "cooldownUntil": "2026-12-21T21:37:36.782808+00:00",
-      "signalHash": "efeaa959e9a0d5e0",
-      "endMs": 1797429600000,
-      "breakoutIndex": 295,
-      "breakoutPrice": 287.14,
-      "reconfirmAt": null,
-      "gate": "trend"
-    },
     {
       "symbol": "WLDUSDT",
       "patternType": "descending_channel",
