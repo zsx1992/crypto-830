@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-29T13:55:57.414327+00:00",
+  "lastScanAt": "2026-12-29T14:07:33.950980+00:00",
   "pushedSignals": [
     {
       "symbol": "ICPUSDT",
@@ -394,21 +394,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 690,
+    "scanned_pairs": 684,
     "failed_pairs": 2,
-    "candidates": 216,
-    "confirmed": 28,
+    "candidates": 213,
+    "confirmed": 27,
     "after_scoring": 11,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 490.9,
+    "duration_seconds": 492.7,
     "source_stats": {
-      "okx": 690
+      "okx": 684
     },
     "health_stats": {
-      "healthy": 652,
-      "sensitive": 38
+      "healthy": 648,
+      "sensitive": 36
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -416,8 +416,8 @@
       "rr": 2,
       "volume": 0,
       "geometry": 3,
-      "trend": 5,
-      "stale": 24,
+      "trend": 4,
+      "stale": 23,
       "demote_hs_top": 6,
       "demote_counter1h": 1,
       "demote_counter1d": 0
