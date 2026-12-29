@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-29T02:23:26.188020+00:00",
+  "lastScanAt": "2026-12-29T04:52:50.689808+00:00",
   "pushedSignals": [
     {
       "symbol": "JCTUSDT",
@@ -411,30 +411,30 @@
   "scanStats": {
     "scanned_pairs": 738,
     "failed_pairs": 4,
-    "candidates": 244,
-    "confirmed": 24,
-    "after_scoring": 9,
+    "candidates": 233,
+    "confirmed": 22,
+    "after_scoring": 8,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 1,
-    "duration_seconds": 524.1,
+    "duration_seconds": 349.7,
     "source_stats": {
       "okx": 738
     },
     "health_stats": {
-      "healthy": 697,
-      "sensitive": 41
+      "healthy": 698,
+      "sensitive": 40
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 2,
       "volume": 0,
-      "geometry": 4,
-      "trend": 3,
+      "geometry": 3,
+      "trend": 4,
       "stale": 19,
       "demote_hs_top": 5,
-      "demote_counter1h": 1,
+      "demote_counter1h": 0,
       "demote_counter1d": 0
     }
   },
@@ -902,6 +902,22 @@
       "breakoutPrice": 178.52,
       "reconfirmAt": null,
       "gate": "demote_counter1h"
+    },
+    {
+      "symbol": "ZRXUSDT",
+      "patternType": "double_bottom",
+      "interval": "4h",
+      "direction": "LONG",
+      "strength": 72,
+      "detectedAt": "2026-12-29T04:52:50.689659+00:00",
+      "pushedAt": "2026-12-29T04:52:50.689659+00:00",
+      "cooldownUntil": "2026-12-29T12:52:50.689659+00:00",
+      "signalHash": "78f53f7b2919d3ec",
+      "endMs": 1797321600000,
+      "breakoutIndex": 298,
+      "breakoutPrice": 0.07144,
+      "reconfirmAt": null,
+      "gate": "trend"
     }
   ]
 }
