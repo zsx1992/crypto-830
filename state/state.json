@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-30T16:01:18.545466+00:00",
+  "lastScanAt": "2026-12-30T18:00:19.689961+00:00",
   "pushedSignals": [
     {
       "symbol": "MUUSDT",
@@ -391,36 +391,51 @@
       "breakoutIndex": 297,
       "breakoutPrice": 0.06654,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "CRMLUSDT",
+      "patternType": "double_top",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 71,
+      "detectedAt": "2026-12-30T18:00:19.689647+00:00",
+      "pushedAt": "2026-12-30T18:00:19.689647+00:00",
+      "cooldownUntil": "2026-12-30T18:30:19.689647+00:00",
+      "signalHash": "f6a8ff5b520640ba",
+      "endMs": 1798637400000,
+      "breakoutIndex": 586,
+      "breakoutPrice": 3.9145,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 683,
+    "scanned_pairs": 693,
     "failed_pairs": 3,
-    "candidates": 209,
-    "confirmed": 27,
-    "after_scoring": 11,
+    "candidates": 208,
+    "confirmed": 29,
+    "after_scoring": 12,
     "after_dedup": 1,
     "pushed": 1,
     "observed": 0,
-    "duration_seconds": 513.0,
+    "duration_seconds": 514.3,
     "source_stats": {
-      "okx": 683
+      "okx": 693
     },
     "health_stats": {
-      "healthy": 647,
-      "sensitive": 36
+      "healthy": 658,
+      "sensitive": 35
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 1,
+      "rr": 0,
       "volume": 0,
-      "geometry": 5,
-      "trend": 3,
+      "geometry": 6,
+      "trend": 4,
       "stale": 22,
-      "demote_hs_top": 6,
+      "demote_hs_top": 7,
       "demote_counter1h": 0,
-      "demote_counter1d": 1
+      "demote_counter1d": 0
     }
   },
   "observedSignals": [
