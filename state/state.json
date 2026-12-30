@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-30T02:23:41.133635+00:00",
+  "lastScanAt": "2026-12-30T07:48:20.350538+00:00",
   "pushedSignals": [
     {
       "symbol": "PANWUSDT",
@@ -409,21 +409,21 @@
     }
   ],
   "scanStats": {
-    "scanned_pairs": 671,
+    "scanned_pairs": 683,
     "failed_pairs": 3,
-    "candidates": 215,
-    "confirmed": 30,
-    "after_scoring": 12,
+    "candidates": 219,
+    "confirmed": 23,
+    "after_scoring": 7,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 467.3,
+    "duration_seconds": 328.7,
     "source_stats": {
-      "okx": 671
+      "okx": 683
     },
     "health_stats": {
-      "healthy": 635,
-      "sensitive": 36
+      "healthy": 646,
+      "sensitive": 37
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -431,8 +431,8 @@
       "rr": 1,
       "volume": 0,
       "geometry": 5,
-      "trend": 4,
-      "stale": 25,
+      "trend": 3,
+      "stale": 20,
       "demote_hs_top": 7,
       "demote_counter1h": 0,
       "demote_counter1d": 0
