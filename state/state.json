@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-30T02:12:43.625003+00:00",
+  "lastScanAt": "2026-12-30T02:23:41.133635+00:00",
   "pushedSignals": [
     {
       "symbol": "PANWUSDT",
@@ -412,12 +412,12 @@
     "scanned_pairs": 671,
     "failed_pairs": 3,
     "candidates": 215,
-    "confirmed": 31,
+    "confirmed": 30,
     "after_scoring": 12,
     "after_dedup": 0,
     "pushed": 0,
     "observed": 0,
-    "duration_seconds": 476.1,
+    "duration_seconds": 467.3,
     "source_stats": {
       "okx": 671
     },
@@ -431,8 +431,8 @@
       "rr": 1,
       "volume": 0,
       "geometry": 5,
-      "trend": 5,
-      "stale": 26,
+      "trend": 4,
+      "stale": 25,
       "demote_hs_top": 7,
       "demote_counter1h": 0,
       "demote_counter1d": 0
