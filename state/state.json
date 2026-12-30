@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-30T07:48:20.350538+00:00",
+  "lastScanAt": "2026-12-30T09:45:37.252103+00:00",
   "pushedSignals": [
     {
       "symbol": "PANWUSDT",
@@ -406,24 +406,39 @@
       "breakoutIndex": 361,
       "breakoutPrice": 5.994,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "CXMTUSDT",
+      "patternType": "ascending_channel",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 77,
+      "detectedAt": "2026-12-30T09:45:37.251894+00:00",
+      "pushedAt": "2026-12-30T09:45:37.251894+00:00",
+      "cooldownUntil": "2026-12-30T17:45:37.251894+00:00",
+      "signalHash": "9d53370d635b9f60",
+      "endMs": 1797523200000,
+      "breakoutIndex": 249,
+      "breakoutPrice": 5.857,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 683,
-    "failed_pairs": 3,
-    "candidates": 219,
-    "confirmed": 23,
-    "after_scoring": 7,
-    "after_dedup": 0,
-    "pushed": 0,
+    "scanned_pairs": 678,
+    "failed_pairs": 2,
+    "candidates": 210,
+    "confirmed": 24,
+    "after_scoring": 8,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 0,
-    "duration_seconds": 328.7,
+    "duration_seconds": 363.4,
     "source_stats": {
-      "okx": 683
+      "okx": 678
     },
     "health_stats": {
-      "healthy": 646,
-      "sensitive": 37
+      "healthy": 644,
+      "sensitive": 34
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -431,9 +446,9 @@
       "rr": 1,
       "volume": 0,
       "geometry": 5,
-      "trend": 3,
-      "stale": 20,
-      "demote_hs_top": 7,
+      "trend": 4,
+      "stale": 19,
+      "demote_hs_top": 6,
       "demote_counter1h": 0,
       "demote_counter1d": 0
     }
