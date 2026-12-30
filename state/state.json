@@ -1,52 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-30T10:00:54.240599+00:00",
+  "lastScanAt": "2026-12-30T16:01:18.545466+00:00",
   "pushedSignals": [
-    {
-      "symbol": "PANWUSDT",
-      "patternType": "double_bottom",
-      "interval": "4h",
-      "direction": "LONG",
-      "strength": 77,
-      "detectedAt": "2026-12-23T10:42:09.601345+00:00",
-      "pushedAt": "2026-12-23T10:42:09.601345+00:00",
-      "cooldownUntil": "2026-12-23T18:42:09.601345+00:00",
-      "signalHash": "4487da9ae5276139",
-      "endMs": 1794931200000,
-      "breakoutIndex": 92,
-      "breakoutPrice": 367.42,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "BTWUSDT",
-      "patternType": "descending_channel",
-      "interval": "15m",
-      "direction": "SHORT",
-      "strength": 73,
-      "detectedAt": "2026-12-23T10:42:14.980611+00:00",
-      "pushedAt": "2026-12-23T10:42:14.980611+00:00",
-      "cooldownUntil": "2026-12-23T11:12:14.980611+00:00",
-      "signalHash": "7f4bad4cedc94d85",
-      "endMs": 1797672600000,
-      "breakoutIndex": 248,
-      "breakoutPrice": 3.2606,
-      "reconfirmAt": null
-    },
-    {
-      "symbol": "WLDUSDT",
-      "patternType": "descending_channel",
-      "interval": "15m",
-      "direction": "LONG",
-      "strength": 72,
-      "detectedAt": "2026-12-23T11:05:12.979237+00:00",
-      "pushedAt": "2026-12-23T11:05:12.979237+00:00",
-      "cooldownUntil": "2026-12-23T11:35:12.979237+00:00",
-      "signalHash": "38ea6062fa9600d8",
-      "endMs": 1797884100000,
-      "breakoutIndex": 454,
-      "breakoutPrice": 0.2365,
-      "reconfirmAt": null
-    },
     {
       "symbol": "MUUSDT",
       "patternType": "double_bottom",
@@ -421,24 +376,39 @@
       "breakoutIndex": 249,
       "breakoutPrice": 5.857,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "KGENUSDT",
+      "patternType": "double_bottom",
+      "interval": "4h",
+      "direction": "LONG",
+      "strength": 73,
+      "detectedAt": "2026-12-30T16:01:18.545174+00:00",
+      "pushedAt": "2026-12-30T16:01:18.545174+00:00",
+      "cooldownUntil": "2026-12-31T00:01:18.545174+00:00",
+      "signalHash": "14531da2852e9005",
+      "endMs": 1797984000000,
+      "breakoutIndex": 297,
+      "breakoutPrice": 0.06654,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 680,
-    "failed_pairs": 2,
-    "candidates": 213,
-    "confirmed": 24,
-    "after_scoring": 8,
-    "after_dedup": 0,
-    "pushed": 0,
+    "scanned_pairs": 683,
+    "failed_pairs": 3,
+    "candidates": 209,
+    "confirmed": 27,
+    "after_scoring": 11,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 0,
-    "duration_seconds": 336.9,
+    "duration_seconds": 513.0,
     "source_stats": {
-      "okx": 680
+      "okx": 683
     },
     "health_stats": {
-      "healthy": 646,
-      "sensitive": 34
+      "healthy": 647,
+      "sensitive": 36
     },
     "kill_breakdown": {
       "freshness": 0,
@@ -446,30 +416,14 @@
       "rr": 1,
       "volume": 0,
       "geometry": 5,
-      "trend": 4,
-      "stale": 19,
+      "trend": 3,
+      "stale": 22,
       "demote_hs_top": 6,
       "demote_counter1h": 0,
-      "demote_counter1d": 0
+      "demote_counter1d": 1
     }
   },
   "observedSignals": [
-    {
-      "symbol": "MRNAUSDT",
-      "patternType": "double_bottom",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 74,
-      "detectedAt": "2026-12-23T13:27:48.388525+00:00",
-      "pushedAt": "2026-12-23T13:27:48.388525+00:00",
-      "cooldownUntil": "2026-12-23T15:27:48.388525+00:00",
-      "signalHash": "44c753c7aaa4ffe6",
-      "endMs": 1797861600000,
-      "breakoutIndex": 354,
-      "breakoutPrice": 245.33,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
     {
       "symbol": "MUUUSDT",
       "patternType": "head_shoulders_top",
