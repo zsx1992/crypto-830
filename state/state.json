@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-31T22:08:29.249832+00:00",
+  "lastScanAt": "2026-12-31T22:21:18.365421+00:00",
   "pushedSignals": [
     {
       "symbol": "SOXLUSDT",
@@ -526,24 +526,54 @@
       "breakoutIndex": 391,
       "breakoutPrice": 0.7376,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "patternType": "descending_channel",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 82,
+      "detectedAt": "2026-12-31T22:21:13.941663+00:00",
+      "pushedAt": "2026-12-31T22:21:13.941663+00:00",
+      "cooldownUntil": "2027-01-01T06:21:13.941663+00:00",
+      "signalHash": "e3d3045a7f43aeee",
+      "endMs": 1795636800000,
+      "breakoutIndex": 93,
+      "breakoutPrice": 0.03853,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "MSTRUSDT",
+      "patternType": "ascending_channel",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 74,
+      "detectedAt": "2026-12-31T22:21:18.365213+00:00",
+      "pushedAt": "2026-12-31T22:21:18.365213+00:00",
+      "cooldownUntil": "2026-12-31T22:51:18.365213+00:00",
+      "signalHash": "9e94dd630a663d6b",
+      "endMs": 1798393500000,
+      "breakoutIndex": 218,
+      "breakoutPrice": 65.47,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 705,
+    "scanned_pairs": 701,
     "failed_pairs": 3,
-    "candidates": 224,
+    "candidates": 223,
     "confirmed": 34,
     "after_scoring": 14,
     "after_dedup": 2,
     "pushed": 2,
-    "observed": 1,
-    "duration_seconds": 485.1,
+    "observed": 0,
+    "duration_seconds": 336.5,
     "source_stats": {
-      "okx": 705
+      "okx": 701
     },
     "health_stats": {
-      "healthy": 657,
-      "sensitive": 48
+      "healthy": 654,
+      "sensitive": 47
     },
     "kill_breakdown": {
       "freshness": 0,
