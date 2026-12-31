@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-31T15:39:29.165712+00:00",
+  "lastScanAt": "2026-12-31T15:55:28.245082+00:00",
   "pushedSignals": [
     {
       "symbol": "IRENUSDT",
@@ -456,19 +456,19 @@
   "scanStats": {
     "scanned_pairs": 763,
     "failed_pairs": 3,
-    "candidates": 226,
-    "confirmed": 34,
-    "after_scoring": 13,
-    "after_dedup": 1,
-    "pushed": 1,
+    "candidates": 229,
+    "confirmed": 33,
+    "after_scoring": 12,
+    "after_dedup": 0,
+    "pushed": 0,
     "observed": 0,
-    "duration_seconds": 373.5,
+    "duration_seconds": 531.1,
     "source_stats": {
       "okx": 763
     },
     "health_stats": {
-      "healthy": 719,
-      "sensitive": 44
+      "healthy": 720,
+      "sensitive": 43
     },
     "kill_breakdown": {
       "freshness": 0,
