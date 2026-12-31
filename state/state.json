@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2026-12-31T02:23:31.007593+00:00",
+  "lastScanAt": "2026-12-31T07:05:51.277653+00:00",
   "pushedSignals": [
     {
       "symbol": "INJUSDT",
@@ -421,34 +421,79 @@
       "breakoutIndex": 106,
       "breakoutPrice": 0.01834,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "patternType": "descending_channel",
+      "interval": "1h",
+      "direction": "LONG",
+      "strength": 76,
+      "detectedAt": "2026-12-31T07:05:36.302527+00:00",
+      "pushedAt": "2026-12-31T07:05:36.302527+00:00",
+      "cooldownUntil": "2026-12-31T09:05:36.302527+00:00",
+      "signalHash": "4804454a2dadefb7",
+      "endMs": 1798657200000,
+      "breakoutIndex": 392,
+      "breakoutPrice": 61.47,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "LTCUSDT",
+      "patternType": "double_bottom",
+      "interval": "1h",
+      "direction": "LONG",
+      "strength": 70,
+      "detectedAt": "2026-12-31T07:05:40.157664+00:00",
+      "pushedAt": "2026-12-31T07:05:40.157664+00:00",
+      "cooldownUntil": "2026-12-31T09:05:40.157664+00:00",
+      "signalHash": "16c6010a8d27afe5",
+      "endMs": 1798657200000,
+      "breakoutIndex": 392,
+      "breakoutPrice": 40.8,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "MSTRUSDT",
+      "patternType": "double_bottom",
+      "interval": "1h",
+      "direction": "LONG",
+      "strength": 64,
+      "detectedAt": "2026-12-31T07:05:43.926276+00:00",
+      "pushedAt": "2026-12-31T07:05:43.926276+00:00",
+      "cooldownUntil": "2026-12-31T09:05:43.926276+00:00",
+      "signalHash": "7721391dc01dd417",
+      "endMs": 1798570800000,
+      "breakoutIndex": 392,
+      "breakoutPrice": 66.44,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 752,
+    "scanned_pairs": 744,
     "failed_pairs": 2,
-    "candidates": 235,
+    "candidates": 242,
     "confirmed": 33,
-    "after_scoring": 15,
-    "after_dedup": 1,
-    "pushed": 1,
-    "observed": 0,
-    "duration_seconds": 368.4,
+    "after_scoring": 18,
+    "after_dedup": 3,
+    "pushed": 3,
+    "observed": 2,
+    "duration_seconds": 433.6,
     "source_stats": {
-      "okx": 752
+      "okx": 744
     },
     "health_stats": {
-      "healthy": 712,
+      "healthy": 704,
       "sensitive": 40
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 3,
+      "rr": 2,
       "volume": 0,
       "geometry": 5,
       "trend": 2,
-      "stale": 25,
-      "demote_hs_top": 7,
+      "stale": 24,
+      "demote_hs_top": 5,
       "demote_counter1h": 0,
       "demote_counter1d": 1
     }
@@ -821,6 +866,38 @@
       "breakoutPrice": 0.01963,
       "reconfirmAt": null,
       "gate": "rr"
+    },
+    {
+      "symbol": "DNAUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 82,
+      "detectedAt": "2026-12-31T07:05:47.540109+00:00",
+      "pushedAt": "2026-12-31T07:05:47.540109+00:00",
+      "cooldownUntil": "2026-12-31T15:05:47.540109+00:00",
+      "signalHash": "8e25ac632f6f2eb0",
+      "endMs": 1795507200000,
+      "breakoutIndex": 79,
+      "breakoutPrice": 0.1424,
+      "reconfirmAt": null,
+      "gate": "trend"
+    },
+    {
+      "symbol": "API3USDT",
+      "patternType": "head_shoulders_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 71,
+      "detectedAt": "2026-12-31T07:05:51.277499+00:00",
+      "pushedAt": "2026-12-31T07:05:51.277499+00:00",
+      "cooldownUntil": "2026-12-31T15:05:51.277499+00:00",
+      "signalHash": "9a8b6524940a5876",
+      "endMs": 1796083200000,
+      "breakoutIndex": 131,
+      "breakoutPrice": 0.1678,
+      "reconfirmAt": null,
+      "gate": "trend"
     }
   ]
 }
