@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2027-01-01T20:36:34.750789+00:00",
+  "lastScanAt": "2027-01-01T22:41:51.976649+00:00",
   "pushedSignals": [
     {
       "symbol": "INITUSDT",
@@ -586,23 +586,38 @@
       "breakoutIndex": 544,
       "breakoutPrice": 0.11655,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "UNIUSDT",
+      "patternType": "double_top",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 66,
+      "detectedAt": "2027-01-01T22:41:51.976419+00:00",
+      "pushedAt": "2027-01-01T22:41:51.976419+00:00",
+      "cooldownUntil": "2027-01-02T00:41:51.976419+00:00",
+      "signalHash": "389ec1793ab64831",
+      "endMs": 1798808400000,
+      "breakoutIndex": 398,
+      "breakoutPrice": 4.677,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 571,
+    "scanned_pairs": 589,
     "failed_pairs": 1,
-    "candidates": 201,
-    "confirmed": 31,
-    "after_scoring": 16,
-    "after_dedup": 0,
-    "pushed": 0,
+    "candidates": 209,
+    "confirmed": 28,
+    "after_scoring": 15,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 0,
-    "duration_seconds": 312.5,
+    "duration_seconds": 310.8,
     "source_stats": {
-      "okx": 571
+      "okx": 589
     },
     "health_stats": {
-      "healthy": 532,
+      "healthy": 550,
       "sensitive": 39
     },
     "kill_breakdown": {
@@ -610,9 +625,9 @@
       "strength": 0,
       "rr": 2,
       "volume": 0,
-      "geometry": 6,
-      "trend": 3,
-      "stale": 22,
+      "geometry": 4,
+      "trend": 4,
+      "stale": 18,
       "demote_hs_top": 2,
       "demote_counter1h": 0,
       "demote_counter1d": 1
