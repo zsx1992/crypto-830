@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2027-01-01T08:02:25.469717+00:00",
+  "lastScanAt": "2027-01-01T11:40:03.052746+00:00",
   "pushedSignals": [
-    {
-      "symbol": "NMRUSDT",
-      "patternType": "descending_channel",
-      "interval": "4h",
-      "direction": "LONG",
-      "strength": 80,
-      "detectedAt": "2026-12-25T11:16:07.220419+00:00",
-      "pushedAt": "2026-12-25T11:16:07.220419+00:00",
-      "cooldownUntil": "2026-12-25T19:16:07.220419+00:00",
-      "signalHash": "1f8628ea7c044064",
-      "endMs": 1796328000000,
-      "breakoutIndex": 196,
-      "breakoutPrice": 7.593,
-      "reconfirmAt": null
-    },
     {
       "symbol": "COREUSDT",
       "patternType": "double_bottom",
@@ -556,33 +541,63 @@
       "breakoutIndex": 593,
       "breakoutPrice": 0.11655,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "patternType": "ascending_channel",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 74,
+      "detectedAt": "2027-01-01T11:39:52.337154+00:00",
+      "pushedAt": "2027-01-01T11:39:52.337154+00:00",
+      "cooldownUntil": "2027-01-01T13:39:52.337154+00:00",
+      "signalHash": "9f8564cade4e59a0",
+      "endMs": 1798642800000,
+      "breakoutIndex": 379,
+      "breakoutPrice": 1.411,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "USARUSDT",
+      "patternType": "descending_channel",
+      "interval": "15m",
+      "direction": "LONG",
+      "strength": 72,
+      "detectedAt": "2027-01-01T11:39:57.567256+00:00",
+      "pushedAt": "2027-01-01T11:39:57.567256+00:00",
+      "cooldownUntil": "2027-01-01T12:09:57.567256+00:00",
+      "signalHash": "8b0c0b2c06595adf",
+      "endMs": 1798449300000,
+      "breakoutIndex": 208,
+      "breakoutPrice": 6.59,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 634,
+    "scanned_pairs": 608,
     "failed_pairs": 2,
-    "candidates": 205,
-    "confirmed": 25,
-    "after_scoring": 9,
-    "after_dedup": 1,
-    "pushed": 1,
+    "candidates": 209,
+    "confirmed": 26,
+    "after_scoring": 10,
+    "after_dedup": 2,
+    "pushed": 2,
     "observed": 1,
-    "duration_seconds": 319.3,
+    "duration_seconds": 328.0,
     "source_stats": {
-      "okx": 634
+      "okx": 608
     },
     "health_stats": {
-      "healthy": 587,
-      "sensitive": 47
+      "healthy": 562,
+      "sensitive": 46
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 3,
+      "rr": 2,
       "volume": 0,
       "geometry": 5,
-      "trend": 3,
-      "stale": 18,
+      "trend": 4,
+      "stale": 20,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
       "demote_counter1d": 2
@@ -1036,6 +1051,22 @@
       "breakoutPrice": 0.2152,
       "reconfirmAt": null,
       "gate": "demote_hs_top"
+    },
+    {
+      "symbol": "SOXLUSDT",
+      "patternType": "ascending_channel",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 81,
+      "detectedAt": "2027-01-01T11:40:03.052566+00:00",
+      "pushedAt": "2027-01-01T11:40:03.052566+00:00",
+      "cooldownUntil": "2027-01-01T12:10:03.052566+00:00",
+      "signalHash": "f7dfeb675399d30f",
+      "endMs": 1798407000000,
+      "breakoutIndex": 168,
+      "breakoutPrice": 38.09,
+      "reconfirmAt": null,
+      "gate": "trend"
     }
   ]
 }
