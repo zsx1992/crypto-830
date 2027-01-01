@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "lastScanAt": "2027-01-01T11:57:17.902600+00:00",
+  "lastScanAt": "2027-01-01T16:33:02.350169+00:00",
   "pushedSignals": [
-    {
-      "symbol": "COREUSDT",
-      "patternType": "double_bottom",
-      "interval": "1h",
-      "direction": "LONG",
-      "strength": 70,
-      "detectedAt": "2026-12-25T13:24:59.849946+00:00",
-      "pushedAt": "2026-12-25T13:24:59.849946+00:00",
-      "cooldownUntil": "2026-12-25T15:24:59.849946+00:00",
-      "signalHash": "db16118446a3de4b",
-      "endMs": 1797883200000,
-      "breakoutIndex": 392,
-      "breakoutPrice": 0.006175,
-      "reconfirmAt": null
-    },
     {
       "symbol": "INITUSDT",
       "patternType": "double_top",
@@ -571,71 +556,54 @@
       "breakoutIndex": 208,
       "breakoutPrice": 6.59,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "DNAUSDT",
+      "patternType": "double_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 87,
+      "detectedAt": "2027-01-01T16:32:54.788369+00:00",
+      "pushedAt": "2027-01-01T16:32:54.788369+00:00",
+      "cooldownUntil": "2027-01-02T00:32:54.788369+00:00",
+      "signalHash": "8e25ac632f6f2eb0",
+      "endMs": 1795507200000,
+      "breakoutIndex": 70,
+      "breakoutPrice": 0.1424,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 606,
-    "failed_pairs": 2,
-    "candidates": 208,
-    "confirmed": 26,
-    "after_scoring": 9,
-    "after_dedup": 0,
-    "pushed": 0,
-    "observed": 0,
-    "duration_seconds": 287.3,
+    "scanned_pairs": 603,
+    "failed_pairs": 1,
+    "candidates": 198,
+    "confirmed": 29,
+    "after_scoring": 14,
+    "after_dedup": 1,
+    "pushed": 1,
+    "observed": 2,
+    "duration_seconds": 297.9,
     "source_stats": {
-      "okx": 606
+      "okx": 603
     },
     "health_stats": {
       "healthy": 559,
-      "sensitive": 47
+      "sensitive": 44
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 2,
+      "rr": 1,
       "volume": 0,
-      "geometry": 5,
-      "trend": 5,
-      "stale": 20,
+      "geometry": 6,
+      "trend": 3,
+      "stale": 21,
       "demote_hs_top": 3,
       "demote_counter1h": 0,
-      "demote_counter1d": 2
+      "demote_counter1d": 1
     }
   },
   "observedSignals": [
-    {
-      "symbol": "MUUUSDT",
-      "patternType": "head_shoulders_top",
-      "interval": "4h",
-      "direction": "SHORT",
-      "strength": 78,
-      "detectedAt": "2026-12-25T15:04:59.310738+00:00",
-      "pushedAt": "2026-12-25T15:04:59.310738+00:00",
-      "cooldownUntil": "2026-12-25T23:04:59.310738+00:00",
-      "signalHash": "6778d5de0c87a62c",
-      "endMs": 1797840000000,
-      "breakoutIndex": 279,
-      "breakoutPrice": 13.933,
-      "reconfirmAt": null,
-      "gate": "demote_hs_top"
-    },
-    {
-      "symbol": "SOXSUSDT",
-      "patternType": "double_bottom",
-      "interval": "15m",
-      "direction": "LONG",
-      "strength": 69,
-      "detectedAt": "2026-12-25T15:05:04.249083+00:00",
-      "pushedAt": "2026-12-25T15:05:04.249083+00:00",
-      "cooldownUntil": "2026-12-25T15:35:04.249083+00:00",
-      "signalHash": "f546f89ccfaa7817",
-      "endMs": 1798123500000,
-      "breakoutIndex": 516,
-      "breakoutPrice": 37.18,
-      "reconfirmAt": null,
-      "gate": "demote_counter1d"
-    },
     {
       "symbol": "ZHONGJIUSDT",
       "patternType": "head_shoulders_top",
@@ -1067,6 +1035,38 @@
       "breakoutPrice": 38.09,
       "reconfirmAt": null,
       "gate": "trend"
+    },
+    {
+      "symbol": "MUUUSDT",
+      "patternType": "head_shoulders_top",
+      "interval": "4h",
+      "direction": "SHORT",
+      "strength": 80,
+      "detectedAt": "2027-01-01T16:32:58.740013+00:00",
+      "pushedAt": "2027-01-01T16:32:58.740013+00:00",
+      "cooldownUntil": "2027-01-02T00:32:58.740013+00:00",
+      "signalHash": "6778d5de0c87a62c",
+      "endMs": 1797840000000,
+      "breakoutIndex": 236,
+      "breakoutPrice": 13.933,
+      "reconfirmAt": null,
+      "gate": "demote_hs_top"
+    },
+    {
+      "symbol": "MINAUSDT",
+      "patternType": "head_shoulders_bottom",
+      "interval": "4h",
+      "direction": "LONG",
+      "strength": 72,
+      "detectedAt": "2027-01-01T16:33:02.350009+00:00",
+      "pushedAt": "2027-01-01T16:33:02.350009+00:00",
+      "cooldownUntil": "2027-01-02T00:33:02.350009+00:00",
+      "signalHash": "74a65b68df43df4e",
+      "endMs": 1797105600000,
+      "breakoutIndex": 290,
+      "breakoutPrice": 0.04912,
+      "reconfirmAt": null,
+      "gate": "geometry"
     }
   ]
 }
