@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2027-01-01T03:05:50.354097+00:00",
+  "lastScanAt": "2027-01-01T03:22:15.887237+00:00",
   "pushedSignals": [
     {
       "symbol": "SOXLUSDT",
@@ -526,18 +526,48 @@
       "breakoutIndex": 218,
       "breakoutPrice": 65.47,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "MONUSDT",
+      "patternType": "ascending_channel",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 81,
+      "detectedAt": "2027-01-01T03:22:10.977823+00:00",
+      "pushedAt": "2027-01-01T03:22:10.977823+00:00",
+      "cooldownUntil": "2027-01-01T05:22:10.977823+00:00",
+      "signalHash": "fa58922da6e9b509",
+      "endMs": 1798678800000,
+      "breakoutIndex": 387,
+      "breakoutPrice": 0.008491,
+      "reconfirmAt": null
+    },
+    {
+      "symbol": "SNXXUSDT",
+      "patternType": "ascending_channel",
+      "interval": "15m",
+      "direction": "SHORT",
+      "strength": 60,
+      "detectedAt": "2027-01-01T03:22:15.887011+00:00",
+      "pushedAt": "2027-01-01T03:22:15.887011+00:00",
+      "cooldownUntil": "2027-01-01T03:52:15.887011+00:00",
+      "signalHash": "d9acf1c710df387b",
+      "endMs": 1798412400000,
+      "breakoutIndex": 201,
+      "breakoutPrice": 14.86,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
     "scanned_pairs": 660,
     "failed_pairs": 2,
-    "candidates": 218,
-    "confirmed": 31,
-    "after_scoring": 12,
-    "after_dedup": 0,
-    "pushed": 0,
+    "candidates": 220,
+    "confirmed": 33,
+    "after_scoring": 14,
+    "after_dedup": 2,
+    "pushed": 2,
     "observed": 0,
-    "duration_seconds": 431.2,
+    "duration_seconds": 322.1,
     "source_stats": {
       "okx": 660
     },
@@ -552,7 +582,7 @@
       "volume": 0,
       "geometry": 5,
       "trend": 5,
-      "stale": 18,
+      "stale": 19,
       "demote_hs_top": 3,
       "demote_counter1h": 1,
       "demote_counter1d": 2
