@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2027-01-01T16:33:02.350169+00:00",
+  "lastScanAt": "2027-01-01T20:17:35.297796+00:00",
   "pushedSignals": [
     {
       "symbol": "INITUSDT",
@@ -571,55 +571,54 @@
       "breakoutIndex": 70,
       "breakoutPrice": 0.1424,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "ACUUSDT",
+      "patternType": "head_shoulders_bottom",
+      "interval": "15m",
+      "direction": "LONG",
+      "strength": 81,
+      "detectedAt": "2027-01-01T20:17:35.297525+00:00",
+      "pushedAt": "2027-01-01T20:17:35.297525+00:00",
+      "cooldownUntil": "2027-01-01T20:47:35.297525+00:00",
+      "signalHash": "7594ceac0ae4b157",
+      "endMs": 1798739100000,
+      "breakoutIndex": 544,
+      "breakoutPrice": 0.11655,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 603,
+    "scanned_pairs": 575,
     "failed_pairs": 1,
-    "candidates": 198,
-    "confirmed": 29,
-    "after_scoring": 14,
+    "candidates": 203,
+    "confirmed": 31,
+    "after_scoring": 16,
     "after_dedup": 1,
     "pushed": 1,
-    "observed": 2,
-    "duration_seconds": 297.9,
+    "observed": 0,
+    "duration_seconds": 317.3,
     "source_stats": {
-      "okx": 603
+      "okx": 575
     },
     "health_stats": {
-      "healthy": 559,
-      "sensitive": 44
+      "healthy": 533,
+      "sensitive": 42
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
-      "rr": 1,
+      "rr": 2,
       "volume": 0,
       "geometry": 6,
       "trend": 3,
       "stale": 21,
-      "demote_hs_top": 3,
+      "demote_hs_top": 2,
       "demote_counter1h": 0,
       "demote_counter1d": 1
     }
   },
   "observedSignals": [
-    {
-      "symbol": "ZHONGJIUSDT",
-      "patternType": "head_shoulders_top",
-      "interval": "1h",
-      "direction": "SHORT",
-      "strength": 64,
-      "detectedAt": "2026-12-25T18:02:48.339641+00:00",
-      "pushedAt": "2026-12-25T18:02:48.339641+00:00",
-      "cooldownUntil": "2026-12-25T20:02:48.339641+00:00",
-      "signalHash": "0ceb9a886c47dd26",
-      "endMs": 1797814800000,
-      "breakoutIndex": 292,
-      "breakoutPrice": 68.16,
-      "reconfirmAt": null,
-      "gate": "demote_hs_top"
-    },
     {
       "symbol": "ADAUSDT",
       "patternType": "descending_channel",
