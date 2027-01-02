@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScanAt": "2027-01-02T03:17:43.333665+00:00",
+  "lastScanAt": "2027-01-02T08:15:20.362277+00:00",
   "pushedSignals": [
     {
       "symbol": "INITUSDT",
@@ -616,31 +616,46 @@
       "breakoutIndex": 298,
       "breakoutPrice": 4.795,
       "reconfirmAt": null
+    },
+    {
+      "symbol": "ENAUSDT",
+      "patternType": "double_top",
+      "interval": "1h",
+      "direction": "SHORT",
+      "strength": 66,
+      "detectedAt": "2027-01-02T08:15:20.362023+00:00",
+      "pushedAt": "2027-01-02T08:15:20.362023+00:00",
+      "cooldownUntil": "2027-01-02T10:15:20.362023+00:00",
+      "signalHash": "94db702445a1065a",
+      "endMs": 1798833600000,
+      "breakoutIndex": 391,
+      "breakoutPrice": 0.11883,
+      "reconfirmAt": null
     }
   ],
   "scanStats": {
-    "scanned_pairs": 635,
+    "scanned_pairs": 673,
     "failed_pairs": 1,
-    "candidates": 218,
+    "candidates": 221,
     "confirmed": 32,
-    "after_scoring": 14,
-    "after_dedup": 0,
-    "pushed": 0,
+    "after_scoring": 13,
+    "after_dedup": 1,
+    "pushed": 1,
     "observed": 0,
-    "duration_seconds": 409.2,
+    "duration_seconds": 330.8,
     "source_stats": {
-      "okx": 635
+      "okx": 673
     },
     "health_stats": {
-      "healthy": 600,
-      "sensitive": 35
+      "healthy": 643,
+      "sensitive": 30
     },
     "kill_breakdown": {
       "freshness": 0,
       "strength": 0,
       "rr": 4,
       "volume": 0,
-      "geometry": 5,
+      "geometry": 6,
       "trend": 4,
       "stale": 20,
       "demote_hs_top": 4,
